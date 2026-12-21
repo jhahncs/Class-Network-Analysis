@@ -12,7 +12,7 @@
 - 데이터: `data/`에는 가상 데이터 또는 출처를 밝힌 공개 데이터만 둔다. 파일마다 `data/README.md`에 설명을 적는다.
 - 저장소는 공개 저장소다. 실제 개인·기관의 비공개 정보, 수강생 정보는 넣지 않는다.
 - Gephi 열 이름 규칙: 노드 `Id`, `Label`, 엣지 `Source`, `Target`, `Type`, `Weight`.
-- 작업 브랜치: `claude/project-thread-w1ywr3`
+- 작업 브랜치: 저장소의 기본 브랜치. 교수자가 12/21에 기본 브랜치 이름을 `main`으로 바꾸기로 함(Claude의 이름 변경은 GitHub 프록시가 거절). 작업 전 `gh api repos/jhahncs/Class-Network-Analysis --jq .default_branch`로 확인하고, `main`이면 main에, 아직 `claude/project-thread-w1ywr3`이면 그 브랜치에 push한다.
 
 ## 저장소 반영 상태
 
