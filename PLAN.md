@@ -14,6 +14,10 @@
 - Gephi 열 이름 규칙: 노드 `Id`, `Label`, 엣지 `Source`, `Target`, `Type`, `Weight`.
 - 작업 브랜치: `claude/project-thread-w1ywr3`
 
+## 저장소 반영 상태
+
+- 2026-12-21: 저장소(jhahncs/Class-Network-Analysis, 공개, 비어 있음)에 push가 403으로 거절됨. 이 저장소에 Claude GitHub App이 설치되어 있지 않다는 메시지. 1일차 파일은 프로젝트 공유 폴더 `/mnt/project-files/class-network-analysis/`에 있고, 커밋은 같은 폴더의 `.day1-commit.bundle`(브랜치 `claude/project-thread-w1ywr3`)에 있다. 앱이 설치되면 이 번들을 가져와 push한 뒤 이어서 작업한다.
+
 ## 진행 기록
 
 | 날짜 | 작업 일차 | 만든 것 |
