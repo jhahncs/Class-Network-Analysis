@@ -12,6 +12,7 @@
 - 데이터: `data/`에는 가상 데이터 또는 출처를 밝힌 공개 데이터만 둔다. 파일마다 `data/README.md`에 설명을 적는다.
 - 저장소는 공개 저장소다. 실제 개인·기관의 비공개 정보, 수강생 정보는 넣지 않는다.
 - Gephi 열 이름 규칙: 노드 `Id`, `Label`, 엣지 `Source`, `Target`, `Type`, `Weight`.
+- 강의 슬라이드: 주차마다 `weeks/weekNN/lecture.pptx`를 함께 만든다(교수자 요청 12/24). 내용은 `tools/slides/weeks/weekNN.js`, 생성은 `cd tools/slides && node build_decks.js NN`. 사용법은 `tools/slides/README.md`.
 - 작업 브랜치: 저장소의 기본 브랜치. 교수자가 12/21에 기본 브랜치 이름을 `main`으로 바꾸기로 함(Claude의 이름 변경은 GitHub 프록시가 거절). 작업 전 `gh api repos/jhahncs/Class-Network-Analysis --jq .default_branch`로 확인하고, `main`이면 main에, 아직 `claude/project-thread-w1ywr3`이면 그 브랜치에 push한다.
 
 ## 저장소 반영 상태
@@ -31,6 +32,7 @@
 | 2026-12-23 | 2일차 | 2주차 강의노트·실습·M2 양식, `data/sample/` 패스 네트워크(방향·가중치)와 지원사업 선정 목록(원자료·정리본, 이분 네트워크). 예약 작업이 12/21·22에 만든 2주차는 저장소 쓰기 거절로 반영되지 않아 이 스레드에서 다시 만들어 올림 |
 | 2026-12-24 | 3일차 | `data/fields/` 다섯 분야 가상 데이터(startup, library, event, sports, agri)와 `generate.py`, 분야별 README(파일 설명, 찾아볼 질문, 교수자용 메모). 예약 작업이 12/23에 만든 3일차는 저장소 쓰기 거절로 반영되지 않아 이 스레드에서 다시 만듦 |
 | 2026-12-24 | 4일차 | 3주차 강의노트·실습·M3 양식·데이터 윤리 체크리스트, `data/sample/pseudonym_practice.csv` |
+| 2026-12-24 | 4일차 추가 | 교수자 요청으로 1~3주차 강의 슬라이드(`lecture.pptx`)와 생성기 `tools/slides/` 추가 |
 
 ## 다음 작업 (하루 한 묶음)
 

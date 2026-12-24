@@ -61,8 +61,9 @@ syllabus.md          15주 강의계획서
 project/             학기 프로젝트 안내
   project-guide.md   프로젝트 진행 안내와 마일스톤
 weeks/               주차별 강의자료와 실습
-  week01/
+  week01/            lecture.md(강의노트), lecture.pptx(슬라이드), lab.md(실습), 과제 양식
 data/                실습용 예시 데이터 (가상 데이터, 출처 표기)
+tools/slides/        강의 슬라이드 생성기
 PLAN.md              자료 제작 계획과 진행 기록
 ```
 

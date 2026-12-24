@@ -1,0 +1,7 @@
+{
+  "name": "network-analysis-slides",
+  "private": true,
+  "description": "주차별 강의 슬라이드(PPTX) 생성기",
+  "scripts": { "build": "node build_decks.js" },
+  "dependencies": { "pptxgenjs": "^3.12.0" }
+}
