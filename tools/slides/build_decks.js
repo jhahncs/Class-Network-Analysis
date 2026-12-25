@@ -298,6 +298,124 @@ const R = {
     }
     return s;
   },
+  bullets(pres, d, sec) {
+    const s = pres.addSlide({ masterName: "CONTENT", sectionTitle: sec });
+    s.addText(d.title, { placeholder: "title" });
+    let top = 1.55;
+    if (d.lead) { s.addText(d.lead, tb({ x: M, y: 1.35, w: W - 2 * M, h: 0.6, fontSize: 16, color: COL.muted })); top = 2.1; }
+    const bw = d.tip ? 8.1 : W - 2 * M;
+    const n = d.items.length;
+    const rowH = Math.min(1.25, (H - top - 0.8) / n);
+    d.items.forEach((it, i) => {
+      const y = top + i * rowH;
+      const it2 = typeof it === "string" ? { head: it } : it;
+      s.addShape("ellipse", { x: M, y: y + 0.08, w: 0.32, h: 0.32, fill: { color: GROUP_COLORS[i % GROUP_COLORS.length] },
+        line: { color: GROUP_COLORS[i % GROUP_COLORS.length] } });
+      const runs = [{ text: it2.head, options: { bold: true, color: COL.deep, fontSize: 18, breakLine: !!it2.body } }];
+      if (it2.body) runs.push({ text: it2.body, options: { color: COL.ink, fontSize: 16 } });
+      s.addText(runs, tb({ x: M + 0.5, y, w: bw - 0.5, h: rowH - 0.08 }));
+    });
+    if (d.tip) {
+      const tx = M + bw + 0.3, tw = W - M - tx;
+      s.addShape("roundRect", { x: tx, y: top, w: tw, h: H - top - 0.85, rectRadius: 0.1, fill: { color: COL.mint },
+        line: { color: COL.mint }, objectName: "tip-panel" });
+      s.addText(d.tip.head || "실무 팁", tb({ x: tx + 0.3, y: top + 0.3, w: tw - 0.6, h: 0.45, fontSize: 17, bold: true, color: COL.teal }));
+      s.addText(d.tip.body, tb({ x: tx + 0.3, y: top + 0.85, w: tw - 0.6, h: H - top - 2.0, fontSize: 15, color: COL.ink }));
+    }
+    return s;
+  },
+  case(pres, d, sec) {
+    const s = pres.addSlide({ masterName: "CONTENT", sectionTitle: sec });
+    s.addText(d.title, { placeholder: "title" });
+    if (d.field) {
+      s.addShape("roundRect", { x: M, y: 1.4, w: 3.2, h: 0.45, rectRadius: 0.2, fill: { color: COL.amber }, line: { color: COL.amber } });
+      s.addText(d.field, tb({ x: M, y: 1.4, w: 3.2, h: 0.45, fontSize: 14, bold: true, color: COL.ink, align: "center", valign: "middle" }));
+    }
+    const heads = d.heads || ["상황", "네트워크로 보면", "알 수 있는 것과 결정"];
+    const gap = 0.5, cw = (W - 2 * M - 2 * gap) / 3, y = 2.15, h = 4.35;
+    d.cols.forEach((c, i) => {
+      const x = M + i * (cw + gap);
+      s.addShape("roundRect", { x, y, w: cw, h, rectRadius: 0.1, fill: { color: i === 1 ? COL.mint : COL.mist },
+        line: { color: i === 1 ? COL.mint : COL.mist }, objectName: `case-${i + 1}` });
+      s.addText(heads[i], tb({ x: x + 0.3, y: y + 0.25, w: cw - 0.6, h: 0.45, fontSize: 18, bold: true, color: i === 2 ? COL.coral : COL.teal }));
+      const body = Array.isArray(c) ? bulletRuns(c, 17) : c;
+      s.addText(body, tb({ x: x + 0.3, y: y + 0.85, w: cw - 0.6, h: h - 1.05, fontSize: 17, color: COL.ink }));
+      if (i < 2) s.addShape("rightArrow", { x: x + cw + 0.1, y: y + h / 2 - 0.2, w: 0.3, h: 0.4,
+        fill: { color: COL.amber }, line: { color: COL.amber } });
+    });
+    return s;
+  },
+  menu(pres, d, sec) {
+    const s = pres.addSlide({ masterName: "CONTENT", sectionTitle: sec });
+    s.addText(d.title, { placeholder: "title" });
+    let top = 1.55;
+    if (d.lead) { s.addText(d.lead, tb({ x: M, y: 1.35, w: W - 2 * M, h: 0.55, fontSize: 16, color: COL.muted })); top = 2.05; }
+    const rowH = Math.min(1.0, (H - top - (d.note ? 1.25 : 0.8)) / d.rows.length);
+    d.rows.forEach((r, i) => {
+      const y = top + i * rowH;
+      numberBadge(s, i + 1, M, y + 0.08, 0.45, COL.teal);
+      let x = M + 0.65;
+      r.path.forEach((p, j) => {
+        const units = [...p].reduce((acc, ch) => acc + (/[\u3131-\uD79D]/.test(ch) ? 0.19 : 0.11), 0);
+        const w = Math.max(0.9, units + 0.45);
+        s.addShape("roundRect", { x, y: y + 0.05, w, h: 0.5, rectRadius: 0.08, fill: { color: COL.deep }, line: { color: COL.deep } });
+        s.addText(p, tb({ x, y: y + 0.05, w, h: 0.5, fontSize: 12, bold: true, color: COL.paper, align: "center", valign: "middle" }));
+        x += w;
+        if (j < r.path.length - 1) {
+          s.addText("›", tb({ x, y: y + 0.05, w: 0.3, h: 0.5, fontSize: 20, bold: true, color: COL.amber, align: "center", valign: "middle" }));
+          x += 0.3;
+        }
+      });
+      if (x > 8.4) {
+        s.addText(r.text, tb({ x: M + 0.65, y: y + 0.58, w: W - 2 * M - 0.65, h: 0.4, fontSize: 14, color: COL.ink, valign: "middle" }));
+      } else {
+        const tx = Math.max(x + 0.3, 6.6);
+        s.addText(r.text, tb({ x: tx, y: y + 0.02, w: W - M - tx, h: Math.min(rowH - 0.05, 0.6), fontSize: 14, color: COL.ink, valign: "middle" }));
+      }
+    });
+    if (d.note) s.addText(d.note, tb({ x: M, y: H - 1.05, w: W - 2 * M, h: 0.5, fontSize: 13, italic: true, color: COL.muted }));
+    return s;
+  },
+  quiz(pres, d, sec) {
+    const s = pres.addSlide({ masterName: "CONTENT", sectionTitle: sec });
+    s.addText(d.title || "확인 문제", { placeholder: "title" });
+    const n = d.qs.length, cols = 2, rows = Math.ceil(n / cols), gap = 0.3;
+    const cw = (W - 2 * M - gap) / cols, ch = (H - 1.6 - 0.8 - gap * (rows - 1)) / rows;
+    d.qs.forEach((q, i) => {
+      const x = M + (i % cols) * (cw + gap), y = 1.6 + Math.floor(i / cols) * (ch + gap);
+      s.addShape("roundRect", { x, y, w: cw, h: ch, rectRadius: 0.1, fill: { color: COL.mist }, line: { color: COL.line, width: 1 },
+        objectName: `quiz-${i + 1}` });
+      s.addText(`Q${i + 1}`, tb({ x: x + 0.3, y: y + 0.25, w: 1, h: 0.45, fontSize: 20, bold: true, color: COL.coral }));
+      s.addText(q, tb({ x: x + 0.3, y: y + 0.8, w: cw - 0.6, h: ch - 1.0, fontSize: 16, color: COL.ink }));
+    });
+    return s;
+  },
+  discuss(pres, d, sec) {
+    const s = pres.addSlide({ masterName: "TITLE_DARK", sectionTitle: sec });
+    s.addText(d.kicker || "함께 생각해 보기", tb({ x: M, y: 0.8, w: 8, h: 0.5, fontSize: 18, bold: true, color: COL.amber }));
+    s.addText(d.question, tb({ x: M, y: 1.4, w: W - 2 * M, h: 1.6, fontSize: 32, bold: true, color: COL.paper }));
+    if (d.prompts) d.prompts.forEach((p, i) => {
+      const y = 3.3 + i * 0.85;
+      numberBadge(s, i + 1, M, y, 0.5, COL.teal);
+      s.addText(p, tb({ x: M + 0.75, y: y - 0.02, w: W - 2 * M - 0.8, h: 0.6, fontSize: 18, color: "E3F4F1", valign: "middle" }));
+    });
+    if (d.time) s.addText(d.time, tb({ x: W - M - 3, y: 0.8, w: 3, h: 0.5, fontSize: 16, color: "BFE3DE", align: "right" }));
+    return s;
+  },
+  stats(pres, d, sec) {
+    const s = pres.addSlide({ masterName: "CONTENT", sectionTitle: sec });
+    s.addText(d.title, { placeholder: "title" });
+    const n = d.stats.length, gap = 0.3, cw = (W - 2 * M - gap * (n - 1)) / n;
+    d.stats.forEach((st, i) => {
+      const x = M + i * (cw + gap);
+      s.addShape("roundRect", { x, y: 1.7, w: cw, h: 2.7, rectRadius: 0.1, fill: { color: i % 2 ? COL.mist : COL.mint },
+        line: { color: i % 2 ? COL.mist : COL.mint }, objectName: `stat-${i + 1}` });
+      s.addText(st.num, tb({ x, y: 1.95, w: cw, h: 1.2, fontSize: 54, bold: true, color: GROUP_COLORS[i % GROUP_COLORS.length], align: "center", valign: "middle" }));
+      s.addText(st.label, tb({ x: x + 0.2, y: 3.2, w: cw - 0.4, h: 1.0, fontSize: 16, bold: true, color: COL.deep, align: "center" }));
+    });
+    if (d.items) s.addText(bulletRuns(d.items, 16), tb({ x: M, y: 4.75, w: W - 2 * M, h: 1.8 }));
+    return s;
+  },
   assignment(pres, d, sec) {
     const s = pres.addSlide({ masterName: "TITLE_DARK", sectionTitle: sec });
     s.addText(d.kicker, tb({ x: M, y: 0.8, w: 8, h: 0.5, fontSize: 18, bold: true, color: COL.amber }));
