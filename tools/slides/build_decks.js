@@ -145,8 +145,19 @@ function drawNetwork(s, fig, box, opts = {}) {
 }
 
 function bulletRuns(items, size = 16, color = COL.ink) {
-  return items.map((t, i) => ({ text: t, options: { bullet: { indent: 18 }, breakLine: i < items.length - 1,
-    paraSpaceAfter: 8, fontSize: size, color } }));
+  // 문자열 또는 { head, body } (머리말은 굵게)
+  const runs = [];
+  items.forEach((t, i) => {
+    const last = i === items.length - 1;
+    const base = { fontSize: size, color };
+    if (typeof t === "string") {
+      runs.push({ text: t, options: { ...base, bullet: { indent: 18 }, breakLine: !last, paraSpaceAfter: 8 } });
+    } else {
+      runs.push({ text: t.head + "  ", options: { ...base, bold: true, color: COL.deep, bullet: { indent: 18 } } });
+      runs.push({ text: t.body, options: { ...base, breakLine: !last, paraSpaceAfter: 8 } });
+    }
+  });
+  return runs;
 }
 
 // ---------------------------------------------------------------- 슬라이드 종류
