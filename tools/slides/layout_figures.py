@@ -91,7 +91,38 @@ def survey_figure(raw_file, groups):
     return _from_lists(nodes, edges, "g", directed=True)
 
 
+def selection_figures():
+    """5주차: 지저분한 선정 기록을 정제해 이분 그림과 기업 투영 그림을 만든다."""
+    import re
+    from collections import Counter
+    from networkx.algorithms import bipartite as bp
+    clean = lambda x: re.sub(r"\s+", "", re.sub(r"\(주\)|㈜", "", x or ""))
+    rows, ind = set(), {}
+    for r in read("data/sample/selection_messy.csv"):
+        c = clean(r["기업명"])
+        if c and 2023 <= int(r["연도"]) <= 2026:
+            rows.add((r["연도"], r["사업명"], c))
+            ind[c] = r["업종"]
+    bi = Counter((c, p) for _, p, c in rows)
+    firms, progs = sorted({c for c, _ in bi}), sorted({p for _, p in bi})
+    nodes = [{"Id": c, "Label": c, "g": "기업"} for c in firms] + [{"Id": p, "Label": p, "g": "지원사업"} for p in progs]
+    edges = [{"Source": c, "Target": p, "Weight": w} for (c, p), w in bi.items()]
+    fig_bi = _from_lists(nodes, edges, "g", bipartite_group="지원사업")
+    B = nx.Graph(); B.add_edges_from(bi)
+    P = bp.weighted_projected_graph(B, firms)
+    # 빽빽한 투영은 업종 순으로 원 위에 둔다 (라벨이 겹치지 않게)
+    import math
+    order = sorted(firms, key=lambda c: (ind[c], c))
+    circle = {c: (0.5 + 0.5 * math.cos(2 * math.pi * i / len(order)), 0.5 + 0.5 * math.sin(2 * math.pi * i / len(order)))
+              for i, c in enumerate(order)}
+    fig_p = _from_lists([{"Id": c, "Label": c, "g": ind[c]} for c in firms],
+                        [{"Source": a, "Target": b, "Weight": d["weight"]} for a, b, d in P.edges(data=True)], "g",
+                        fixed_pos=circle)
+    return fig_bi, fig_p
+
+
 if __name__ == "__main__":
+    SEL = selection_figures()
     out = {
         "event": figure("data/sample/event_nodes.csv", "data/sample/event_edges.csv", "기관유형"),
         "pass": figure("data/sample/pass_nodes.csv", "data/sample/pass_edges.csv", "포지션", directed=True, seed=3),
@@ -107,6 +138,8 @@ if __name__ == "__main__":
                        "통계": (1.0, 1.0), "데이터베이스": (0.98, 0.55),
                        "마케팅": (0.38, 0.36), "전략": (0.22, 0.12), "조직": (0.08, 0.38), "재무": (0.0, 0.05),
                        "스마트팜": (0.7, 0.36), "유통": (0.56, 0.08), "작물": (0.88, 0.1)}),
+        "sel_bipartite": SEL[0],
+        "sel_firms": SEL[1],
         "survey": survey_figure("data/sample/collab_survey_raw.csv",
                                 {r["응답기관"] for r in read("data/sample/collab_survey_raw.csv")}),
     }
