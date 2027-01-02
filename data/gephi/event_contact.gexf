@@ -1,0 +1,606 @@
+<?xml version='1.0' encoding='utf-8'?>
+<gexf xmlns="http://www.gexf.net/1.2draft" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.gexf.net/1.2draft http://www.gexf.net/1.2draft/gexf.xsd" version="1.2">
+  <meta lastmodifieddate="2027-01-02">
+    <creator>NetworkX 3.7</creator>
+  </meta>
+  <graph defaultedgetype="undirected" mode="static" name="">
+    <attributes mode="static" class="node">
+      <attribute id="0" title="기관유형" type="string" />
+      <attribute id="1" title="참가이력" type="string" />
+    </attributes>
+    <nodes>
+      <node id="A001" label="참가자001">
+        <attvalues>
+          <attvalue for="0" value="창업기업" />
+          <attvalue for="1" value="재참가" />
+        </attvalues>
+      </node>
+      <node id="A002" label="참가자002">
+        <attvalues>
+          <attvalue for="0" value="지원기관" />
+          <attvalue for="1" value="재참가" />
+        </attvalues>
+      </node>
+      <node id="A003" label="참가자003">
+        <attvalues>
+          <attvalue for="0" value="대학" />
+          <attvalue for="1" value="재참가" />
+        </attvalues>
+      </node>
+      <node id="A004" label="참가자004">
+        <attvalues>
+          <attvalue for="0" value="투자사" />
+          <attvalue for="1" value="재참가" />
+        </attvalues>
+      </node>
+      <node id="A005" label="참가자005">
+        <attvalues>
+          <attvalue for="0" value="공공기관" />
+          <attvalue for="1" value="재참가" />
+        </attvalues>
+      </node>
+      <node id="A006" label="참가자006">
+        <attvalues>
+          <attvalue for="0" value="창업기업" />
+          <attvalue for="1" value="재참가" />
+        </attvalues>
+      </node>
+      <node id="A007" label="참가자007">
+        <attvalues>
+          <attvalue for="0" value="지원기관" />
+          <attvalue for="1" value="재참가" />
+        </attvalues>
+      </node>
+      <node id="A008" label="참가자008">
+        <attvalues>
+          <attvalue for="0" value="대학" />
+          <attvalue for="1" value="재참가" />
+        </attvalues>
+      </node>
+      <node id="A009" label="참가자009">
+        <attvalues>
+          <attvalue for="0" value="투자사" />
+          <attvalue for="1" value="재참가" />
+        </attvalues>
+      </node>
+      <node id="A010" label="참가자010">
+        <attvalues>
+          <attvalue for="0" value="공공기관" />
+          <attvalue for="1" value="재참가" />
+        </attvalues>
+      </node>
+      <node id="A011" label="참가자011">
+        <attvalues>
+          <attvalue for="0" value="창업기업" />
+          <attvalue for="1" value="재참가" />
+        </attvalues>
+      </node>
+      <node id="A012" label="참가자012">
+        <attvalues>
+          <attvalue for="0" value="지원기관" />
+          <attvalue for="1" value="재참가" />
+        </attvalues>
+      </node>
+      <node id="A013" label="참가자013">
+        <attvalues>
+          <attvalue for="0" value="대학" />
+          <attvalue for="1" value="재참가" />
+        </attvalues>
+      </node>
+      <node id="A014" label="참가자014">
+        <attvalues>
+          <attvalue for="0" value="투자사" />
+          <attvalue for="1" value="재참가" />
+        </attvalues>
+      </node>
+      <node id="A015" label="참가자015">
+        <attvalues>
+          <attvalue for="0" value="공공기관" />
+          <attvalue for="1" value="재참가" />
+        </attvalues>
+      </node>
+      <node id="A016" label="참가자016">
+        <attvalues>
+          <attvalue for="0" value="창업기업" />
+          <attvalue for="1" value="재참가" />
+        </attvalues>
+      </node>
+      <node id="A017" label="참가자017">
+        <attvalues>
+          <attvalue for="0" value="지원기관" />
+          <attvalue for="1" value="재참가" />
+        </attvalues>
+      </node>
+      <node id="A018" label="참가자018">
+        <attvalues>
+          <attvalue for="0" value="대학" />
+          <attvalue for="1" value="재참가" />
+        </attvalues>
+      </node>
+      <node id="A019" label="참가자019">
+        <attvalues>
+          <attvalue for="0" value="투자사" />
+          <attvalue for="1" value="재참가" />
+        </attvalues>
+      </node>
+      <node id="A020" label="참가자020">
+        <attvalues>
+          <attvalue for="0" value="공공기관" />
+          <attvalue for="1" value="재참가" />
+        </attvalues>
+      </node>
+      <node id="A021" label="참가자021">
+        <attvalues>
+          <attvalue for="0" value="창업기업" />
+          <attvalue for="1" value="재참가" />
+        </attvalues>
+      </node>
+      <node id="A022" label="참가자022">
+        <attvalues>
+          <attvalue for="0" value="지원기관" />
+          <attvalue for="1" value="재참가" />
+        </attvalues>
+      </node>
+      <node id="A023" label="참가자023">
+        <attvalues>
+          <attvalue for="0" value="대학" />
+          <attvalue for="1" value="재참가" />
+        </attvalues>
+      </node>
+      <node id="A024" label="참가자024">
+        <attvalues>
+          <attvalue for="0" value="투자사" />
+          <attvalue for="1" value="재참가" />
+        </attvalues>
+      </node>
+      <node id="A025" label="참가자025">
+        <attvalues>
+          <attvalue for="0" value="공공기관" />
+          <attvalue for="1" value="재참가" />
+        </attvalues>
+      </node>
+      <node id="A026" label="참가자026">
+        <attvalues>
+          <attvalue for="0" value="창업기업" />
+          <attvalue for="1" value="첫참가" />
+        </attvalues>
+      </node>
+      <node id="A027" label="참가자027">
+        <attvalues>
+          <attvalue for="0" value="지원기관" />
+          <attvalue for="1" value="첫참가" />
+        </attvalues>
+      </node>
+      <node id="A028" label="참가자028">
+        <attvalues>
+          <attvalue for="0" value="대학" />
+          <attvalue for="1" value="첫참가" />
+        </attvalues>
+      </node>
+      <node id="A029" label="참가자029">
+        <attvalues>
+          <attvalue for="0" value="투자사" />
+          <attvalue for="1" value="첫참가" />
+        </attvalues>
+      </node>
+      <node id="A030" label="참가자030">
+        <attvalues>
+          <attvalue for="0" value="공공기관" />
+          <attvalue for="1" value="첫참가" />
+        </attvalues>
+      </node>
+      <node id="A031" label="참가자031">
+        <attvalues>
+          <attvalue for="0" value="창업기업" />
+          <attvalue for="1" value="첫참가" />
+        </attvalues>
+      </node>
+      <node id="A032" label="참가자032">
+        <attvalues>
+          <attvalue for="0" value="지원기관" />
+          <attvalue for="1" value="첫참가" />
+        </attvalues>
+      </node>
+      <node id="A033" label="참가자033">
+        <attvalues>
+          <attvalue for="0" value="대학" />
+          <attvalue for="1" value="첫참가" />
+        </attvalues>
+      </node>
+      <node id="A034" label="참가자034">
+        <attvalues>
+          <attvalue for="0" value="투자사" />
+          <attvalue for="1" value="첫참가" />
+        </attvalues>
+      </node>
+      <node id="A035" label="참가자035">
+        <attvalues>
+          <attvalue for="0" value="공공기관" />
+          <attvalue for="1" value="첫참가" />
+        </attvalues>
+      </node>
+      <node id="A036" label="참가자036">
+        <attvalues>
+          <attvalue for="0" value="창업기업" />
+          <attvalue for="1" value="첫참가" />
+        </attvalues>
+      </node>
+      <node id="A037" label="참가자037">
+        <attvalues>
+          <attvalue for="0" value="지원기관" />
+          <attvalue for="1" value="첫참가" />
+        </attvalues>
+      </node>
+      <node id="A038" label="참가자038">
+        <attvalues>
+          <attvalue for="0" value="대학" />
+          <attvalue for="1" value="첫참가" />
+        </attvalues>
+      </node>
+      <node id="A039" label="참가자039">
+        <attvalues>
+          <attvalue for="0" value="투자사" />
+          <attvalue for="1" value="첫참가" />
+        </attvalues>
+      </node>
+      <node id="A040" label="참가자040">
+        <attvalues>
+          <attvalue for="0" value="공공기관" />
+          <attvalue for="1" value="첫참가" />
+        </attvalues>
+      </node>
+      <node id="A041" label="참가자041">
+        <attvalues>
+          <attvalue for="0" value="창업기업" />
+          <attvalue for="1" value="첫참가" />
+        </attvalues>
+      </node>
+      <node id="A042" label="참가자042">
+        <attvalues>
+          <attvalue for="0" value="지원기관" />
+          <attvalue for="1" value="첫참가" />
+        </attvalues>
+      </node>
+      <node id="A043" label="참가자043">
+        <attvalues>
+          <attvalue for="0" value="대학" />
+          <attvalue for="1" value="첫참가" />
+        </attvalues>
+      </node>
+      <node id="A044" label="참가자044">
+        <attvalues>
+          <attvalue for="0" value="투자사" />
+          <attvalue for="1" value="첫참가" />
+        </attvalues>
+      </node>
+      <node id="A045" label="참가자045">
+        <attvalues>
+          <attvalue for="0" value="공공기관" />
+          <attvalue for="1" value="첫참가" />
+        </attvalues>
+      </node>
+      <node id="A046" label="참가자046">
+        <attvalues>
+          <attvalue for="0" value="창업기업" />
+          <attvalue for="1" value="첫참가" />
+        </attvalues>
+      </node>
+      <node id="A047" label="참가자047">
+        <attvalues>
+          <attvalue for="0" value="지원기관" />
+          <attvalue for="1" value="첫참가" />
+        </attvalues>
+      </node>
+      <node id="A048" label="참가자048">
+        <attvalues>
+          <attvalue for="0" value="대학" />
+          <attvalue for="1" value="첫참가" />
+        </attvalues>
+      </node>
+      <node id="A049" label="참가자049">
+        <attvalues>
+          <attvalue for="0" value="투자사" />
+          <attvalue for="1" value="첫참가" />
+        </attvalues>
+      </node>
+      <node id="A050" label="참가자050">
+        <attvalues>
+          <attvalue for="0" value="공공기관" />
+          <attvalue for="1" value="첫참가" />
+        </attvalues>
+      </node>
+      <node id="A051" label="참가자051">
+        <attvalues>
+          <attvalue for="0" value="창업기업" />
+          <attvalue for="1" value="첫참가" />
+        </attvalues>
+      </node>
+      <node id="A052" label="참가자052">
+        <attvalues>
+          <attvalue for="0" value="지원기관" />
+          <attvalue for="1" value="첫참가" />
+        </attvalues>
+      </node>
+      <node id="A053" label="참가자053">
+        <attvalues>
+          <attvalue for="0" value="대학" />
+          <attvalue for="1" value="첫참가" />
+        </attvalues>
+      </node>
+      <node id="A054" label="참가자054">
+        <attvalues>
+          <attvalue for="0" value="투자사" />
+          <attvalue for="1" value="첫참가" />
+        </attvalues>
+      </node>
+      <node id="A055" label="참가자055">
+        <attvalues>
+          <attvalue for="0" value="공공기관" />
+          <attvalue for="1" value="첫참가" />
+        </attvalues>
+      </node>
+      <node id="A056" label="참가자056">
+        <attvalues>
+          <attvalue for="0" value="창업기업" />
+          <attvalue for="1" value="첫참가" />
+        </attvalues>
+      </node>
+      <node id="A057" label="참가자057">
+        <attvalues>
+          <attvalue for="0" value="지원기관" />
+          <attvalue for="1" value="첫참가" />
+        </attvalues>
+      </node>
+      <node id="A058" label="참가자058">
+        <attvalues>
+          <attvalue for="0" value="대학" />
+          <attvalue for="1" value="첫참가" />
+        </attvalues>
+      </node>
+      <node id="A059" label="참가자059">
+        <attvalues>
+          <attvalue for="0" value="투자사" />
+          <attvalue for="1" value="첫참가" />
+        </attvalues>
+      </node>
+      <node id="A060" label="참가자060">
+        <attvalues>
+          <attvalue for="0" value="공공기관" />
+          <attvalue for="1" value="첫참가" />
+        </attvalues>
+      </node>
+      <node id="A061" label="참가자061">
+        <attvalues>
+          <attvalue for="0" value="창업기업" />
+          <attvalue for="1" value="첫참가" />
+        </attvalues>
+      </node>
+      <node id="A062" label="참가자062">
+        <attvalues>
+          <attvalue for="0" value="지원기관" />
+          <attvalue for="1" value="첫참가" />
+        </attvalues>
+      </node>
+      <node id="A063" label="참가자063">
+        <attvalues>
+          <attvalue for="0" value="대학" />
+          <attvalue for="1" value="첫참가" />
+        </attvalues>
+      </node>
+      <node id="A064" label="참가자064">
+        <attvalues>
+          <attvalue for="0" value="투자사" />
+          <attvalue for="1" value="첫참가" />
+        </attvalues>
+      </node>
+      <node id="A065" label="참가자065">
+        <attvalues>
+          <attvalue for="0" value="공공기관" />
+          <attvalue for="1" value="첫참가" />
+        </attvalues>
+      </node>
+      <node id="A066" label="참가자066">
+        <attvalues>
+          <attvalue for="0" value="창업기업" />
+          <attvalue for="1" value="첫참가" />
+        </attvalues>
+      </node>
+      <node id="A067" label="참가자067">
+        <attvalues>
+          <attvalue for="0" value="지원기관" />
+          <attvalue for="1" value="첫참가" />
+        </attvalues>
+      </node>
+      <node id="A068" label="참가자068">
+        <attvalues>
+          <attvalue for="0" value="대학" />
+          <attvalue for="1" value="첫참가" />
+        </attvalues>
+      </node>
+      <node id="A069" label="참가자069">
+        <attvalues>
+          <attvalue for="0" value="투자사" />
+          <attvalue for="1" value="첫참가" />
+        </attvalues>
+      </node>
+      <node id="A070" label="참가자070">
+        <attvalues>
+          <attvalue for="0" value="공공기관" />
+          <attvalue for="1" value="첫참가" />
+        </attvalues>
+      </node>
+    </nodes>
+    <edges>
+      <edge source="A001" target="A007" id="0" weight="1.0" />
+      <edge source="A001" target="A011" id="1" weight="1.0" />
+      <edge source="A001" target="A015" id="2" weight="1.0" />
+      <edge source="A001" target="A017" id="3" weight="1.0" />
+      <edge source="A001" target="A019" id="4" weight="1.0" />
+      <edge source="A001" target="A023" id="5" weight="1.0" />
+      <edge source="A001" target="A047" id="6" weight="1.0" />
+      <edge source="A002" target="A004" id="7" weight="1.0" />
+      <edge source="A002" target="A005" id="8" weight="1.0" />
+      <edge source="A002" target="A007" id="9" weight="1.0" />
+      <edge source="A002" target="A008" id="10" weight="1.0" />
+      <edge source="A002" target="A011" id="11" weight="1.0" />
+      <edge source="A002" target="A014" id="12" weight="1.0" />
+      <edge source="A002" target="A017" id="13" weight="1.0" />
+      <edge source="A002" target="A018" id="14" weight="1.0" />
+      <edge source="A002" target="A022" id="15" weight="1.0" />
+      <edge source="A003" target="A004" id="16" weight="1.0" />
+      <edge source="A003" target="A011" id="17" weight="1.0" />
+      <edge source="A003" target="A014" id="18" weight="1.0" />
+      <edge source="A003" target="A015" id="19" weight="1.0" />
+      <edge source="A003" target="A017" id="20" weight="1.0" />
+      <edge source="A003" target="A024" id="21" weight="1.0" />
+      <edge source="A003" target="A036" id="22" weight="1.0" />
+      <edge source="A003" target="A057" id="23" weight="1.0" />
+      <edge source="A004" target="A008" id="24" weight="1.0" />
+      <edge source="A004" target="A009" id="25" weight="1.0" />
+      <edge source="A004" target="A012" id="26" weight="1.0" />
+      <edge source="A004" target="A016" id="27" weight="1.0" />
+      <edge source="A004" target="A017" id="28" weight="2.0" />
+      <edge source="A004" target="A020" id="29" weight="1.0" />
+      <edge source="A004" target="A022" id="30" weight="1.0" />
+      <edge source="A004" target="A023" id="31" weight="1.0" />
+      <edge source="A005" target="A006" id="32" weight="1.0" />
+      <edge source="A005" target="A008" id="33" weight="1.0" />
+      <edge source="A005" target="A012" id="34" weight="1.0" />
+      <edge source="A005" target="A013" id="35" weight="1.0" />
+      <edge source="A005" target="A014" id="36" weight="1.0" />
+      <edge source="A005" target="A015" id="37" weight="1.0" />
+      <edge source="A005" target="A017" id="38" weight="1.0" />
+      <edge source="A005" target="A018" id="39" weight="1.0" />
+      <edge source="A005" target="A023" id="40" weight="1.0" />
+      <edge source="A005" target="A025" id="41" weight="1.0" />
+      <edge source="A006" target="A009" id="42" weight="1.0" />
+      <edge source="A006" target="A014" id="43" weight="1.0" />
+      <edge source="A006" target="A015" id="44" weight="1.0" />
+      <edge source="A006" target="A016" id="45" weight="1.0" />
+      <edge source="A006" target="A018" id="46" weight="1.0" />
+      <edge source="A006" target="A019" id="47" weight="1.0" />
+      <edge source="A006" target="A022" id="48" weight="1.0" />
+      <edge source="A006" target="A063" id="49" weight="1.0" />
+      <edge source="A007" target="A009" id="50" weight="1.0" />
+      <edge source="A007" target="A012" id="51" weight="1.0" />
+      <edge source="A007" target="A016" id="52" weight="1.0" />
+      <edge source="A007" target="A017" id="53" weight="1.0" />
+      <edge source="A007" target="A019" id="54" weight="1.0" />
+      <edge source="A007" target="A022" id="55" weight="1.0" />
+      <edge source="A007" target="A024" id="56" weight="1.0" />
+      <edge source="A007" target="A025" id="57" weight="1.0" />
+      <edge source="A008" target="A011" id="58" weight="1.0" />
+      <edge source="A008" target="A012" id="59" weight="1.0" />
+      <edge source="A008" target="A013" id="60" weight="1.0" />
+      <edge source="A008" target="A014" id="61" weight="1.0" />
+      <edge source="A008" target="A016" id="62" weight="1.0" />
+      <edge source="A008" target="A017" id="63" weight="1.0" />
+      <edge source="A008" target="A020" id="64" weight="1.0" />
+      <edge source="A008" target="A022" id="65" weight="1.0" />
+      <edge source="A008" target="A025" id="66" weight="1.0" />
+      <edge source="A009" target="A011" id="67" weight="1.0" />
+      <edge source="A009" target="A013" id="68" weight="1.0" />
+      <edge source="A009" target="A014" id="69" weight="1.0" />
+      <edge source="A009" target="A020" id="70" weight="1.0" />
+      <edge source="A009" target="A021" id="71" weight="1.0" />
+      <edge source="A009" target="A025" id="72" weight="1.0" />
+      <edge source="A009" target="A027" id="73" weight="2.0" />
+      <edge source="A009" target="A034" id="74" weight="1.0" />
+      <edge source="A009" target="A065" id="75" weight="1.0" />
+      <edge source="A010" target="A018" id="76" weight="1.0" />
+      <edge source="A011" target="A021" id="77" weight="1.0" />
+      <edge source="A011" target="A023" id="78" weight="1.0" />
+      <edge source="A012" target="A013" id="79" weight="1.0" />
+      <edge source="A012" target="A019" id="80" weight="1.0" />
+      <edge source="A012" target="A023" id="81" weight="1.0" />
+      <edge source="A012" target="A028" id="82" weight="1.0" />
+      <edge source="A012" target="A040" id="83" weight="1.0" />
+      <edge source="A012" target="A062" id="84" weight="1.0" />
+      <edge source="A013" target="A016" id="85" weight="1.0" />
+      <edge source="A013" target="A021" id="86" weight="1.0" />
+      <edge source="A013" target="A027" id="87" weight="1.0" />
+      <edge source="A014" target="A017" id="88" weight="1.0" />
+      <edge source="A014" target="A019" id="89" weight="1.0" />
+      <edge source="A014" target="A024" id="90" weight="1.0" />
+      <edge source="A015" target="A016" id="91" weight="1.0" />
+      <edge source="A015" target="A017" id="92" weight="1.0" />
+      <edge source="A015" target="A019" id="93" weight="1.0" />
+      <edge source="A015" target="A023" id="94" weight="2.0" />
+      <edge source="A015" target="A026" id="95" weight="1.0" />
+      <edge source="A015" target="A037" id="96" weight="1.0" />
+      <edge source="A015" target="A046" id="97" weight="1.0" />
+      <edge source="A015" target="A059" id="98" weight="1.0" />
+      <edge source="A016" target="A017" id="99" weight="1.0" />
+      <edge source="A016" target="A038" id="100" weight="1.0" />
+      <edge source="A016" target="A039" id="101" weight="1.0" />
+      <edge source="A017" target="A019" id="102" weight="1.0" />
+      <edge source="A017" target="A021" id="103" weight="1.0" />
+      <edge source="A017" target="A023" id="104" weight="1.0" />
+      <edge source="A017" target="A055" id="105" weight="1.0" />
+      <edge source="A017" target="A070" id="106" weight="1.0" />
+      <edge source="A018" target="A025" id="107" weight="1.0" />
+      <edge source="A018" target="A026" id="108" weight="1.0" />
+      <edge source="A019" target="A022" id="109" weight="1.0" />
+      <edge source="A019" target="A023" id="110" weight="1.0" />
+      <edge source="A020" target="A024" id="111" weight="1.0" />
+      <edge source="A020" target="A025" id="112" weight="1.0" />
+      <edge source="A020" target="A040" id="113" weight="1.0" />
+      <edge source="A020" target="A053" id="114" weight="1.0" />
+      <edge source="A020" target="A058" id="115" weight="1.0" />
+      <edge source="A020" target="A062" id="116" weight="1.0" />
+      <edge source="A021" target="A068" id="117" weight="1.0" />
+      <edge source="A022" target="A023" id="118" weight="1.0" />
+      <edge source="A022" target="A035" id="119" weight="1.0" />
+      <edge source="A022" target="A036" id="120" weight="1.0" />
+      <edge source="A022" target="A069" id="121" weight="1.0" />
+      <edge source="A023" target="A025" id="122" weight="1.0" />
+      <edge source="A023" target="A049" id="123" weight="1.0" />
+      <edge source="A024" target="A042" id="124" weight="1.0" />
+      <edge source="A025" target="A059" id="125" weight="1.0" />
+      <edge source="A026" target="A032" id="126" weight="1.0" />
+      <edge source="A026" target="A046" id="127" weight="1.0" />
+      <edge source="A027" target="A062" id="128" weight="1.0" />
+      <edge source="A028" target="A037" id="129" weight="1.0" />
+      <edge source="A028" target="A041" id="130" weight="1.0" />
+      <edge source="A030" target="A036" id="131" weight="1.0" />
+      <edge source="A030" target="A037" id="132" weight="1.0" />
+      <edge source="A030" target="A055" id="133" weight="1.0" />
+      <edge source="A031" target="A038" id="134" weight="1.0" />
+      <edge source="A032" target="A058" id="135" weight="1.0" />
+      <edge source="A032" target="A063" id="136" weight="1.0" />
+      <edge source="A033" target="A050" id="137" weight="1.0" />
+      <edge source="A033" target="A053" id="138" weight="1.0" />
+      <edge source="A033" target="A056" id="139" weight="1.0" />
+      <edge source="A034" target="A065" id="140" weight="1.0" />
+      <edge source="A035" target="A040" id="141" weight="1.0" />
+      <edge source="A035" target="A063" id="142" weight="1.0" />
+      <edge source="A036" target="A046" id="143" weight="1.0" />
+      <edge source="A036" target="A068" id="144" weight="1.0" />
+      <edge source="A037" target="A044" id="145" weight="1.0" />
+      <edge source="A037" target="A058" id="146" weight="1.0" />
+      <edge source="A038" target="A054" id="147" weight="1.0" />
+      <edge source="A038" target="A066" id="148" weight="1.0" />
+      <edge source="A038" target="A070" id="149" weight="1.0" />
+      <edge source="A039" target="A040" id="150" weight="1.0" />
+      <edge source="A039" target="A056" id="151" weight="1.0" />
+      <edge source="A039" target="A059" id="152" weight="1.0" />
+      <edge source="A040" target="A063" id="153" weight="1.0" />
+      <edge source="A041" target="A063" id="154" weight="1.0" />
+      <edge source="A042" target="A069" id="155" weight="1.0" />
+      <edge source="A044" target="A058" id="156" weight="1.0" />
+      <edge source="A049" target="A063" id="157" weight="1.0" />
+      <edge source="A050" target="A054" id="158" weight="1.0" />
+      <edge source="A050" target="A059" id="159" weight="1.0" />
+      <edge source="A050" target="A061" id="160" weight="1.0" />
+      <edge source="A051" target="A066" id="161" weight="1.0" />
+      <edge source="A052" target="A067" id="162" weight="1.0" />
+      <edge source="A053" target="A062" id="163" weight="1.0" />
+      <edge source="A055" target="A065" id="164" weight="1.0" />
+      <edge source="A056" target="A057" id="165" weight="1.0" />
+      <edge source="A058" target="A070" id="166" weight="1.0" />
+      <edge source="A059" target="A066" id="167" weight="1.0" />
+      <edge source="A061" target="A068" id="168" weight="1.0" />
+      <edge source="A064" target="A065" id="169" weight="1.0" />
+    </edges>
+  </graph>
+</gexf>

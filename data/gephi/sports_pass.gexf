@@ -1,0 +1,186 @@
+<?xml version='1.0' encoding='utf-8'?>
+<gexf xmlns="http://www.gexf.net/1.2draft" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.gexf.net/1.2draft http://www.gexf.net/1.2draft/gexf.xsd" version="1.2">
+  <meta lastmodifieddate="2027-01-02">
+    <creator>NetworkX 3.7</creator>
+  </meta>
+  <graph defaultedgetype="directed" mode="static" name="">
+    <attributes mode="static" class="node">
+      <attribute id="0" title="포지션" type="string" />
+    </attributes>
+    <nodes>
+      <node id="K01" label="선수01">
+        <attvalues>
+          <attvalue for="0" value="GK" />
+        </attvalues>
+      </node>
+      <node id="K02" label="선수02">
+        <attvalues>
+          <attvalue for="0" value="DF" />
+        </attvalues>
+      </node>
+      <node id="K03" label="선수03">
+        <attvalues>
+          <attvalue for="0" value="DF" />
+        </attvalues>
+      </node>
+      <node id="K04" label="선수04">
+        <attvalues>
+          <attvalue for="0" value="DF" />
+        </attvalues>
+      </node>
+      <node id="K05" label="선수05">
+        <attvalues>
+          <attvalue for="0" value="DF" />
+        </attvalues>
+      </node>
+      <node id="K06" label="선수06">
+        <attvalues>
+          <attvalue for="0" value="MF" />
+        </attvalues>
+      </node>
+      <node id="K07" label="선수07">
+        <attvalues>
+          <attvalue for="0" value="MF" />
+        </attvalues>
+      </node>
+      <node id="K08" label="선수08">
+        <attvalues>
+          <attvalue for="0" value="MF" />
+        </attvalues>
+      </node>
+      <node id="K09" label="선수09">
+        <attvalues>
+          <attvalue for="0" value="FW" />
+        </attvalues>
+      </node>
+      <node id="K10" label="선수10">
+        <attvalues>
+          <attvalue for="0" value="FW" />
+        </attvalues>
+      </node>
+      <node id="K11" label="선수11">
+        <attvalues>
+          <attvalue for="0" value="FW" />
+        </attvalues>
+      </node>
+      <node id="K12" label="선수12">
+        <attvalues>
+          <attvalue for="0" value="DF" />
+        </attvalues>
+      </node>
+      <node id="K13" label="선수13">
+        <attvalues>
+          <attvalue for="0" value="MF" />
+        </attvalues>
+      </node>
+      <node id="K14" label="선수14">
+        <attvalues>
+          <attvalue for="0" value="FW" />
+        </attvalues>
+      </node>
+      <node id="K15" label="선수15">
+        <attvalues>
+          <attvalue for="0" value="MF" />
+        </attvalues>
+      </node>
+      <node id="K16" label="선수16">
+        <attvalues>
+          <attvalue for="0" value="GK" />
+        </attvalues>
+      </node>
+    </nodes>
+    <edges>
+      <edge source="K01" target="K02" id="0" weight="34.0" />
+      <edge source="K01" target="K03" id="1" weight="27.0" />
+      <edge source="K01" target="K04" id="2" weight="26.0" />
+      <edge source="K01" target="K05" id="3" weight="28.0" />
+      <edge source="K02" target="K03" id="4" weight="24.0" />
+      <edge source="K02" target="K04" id="5" weight="10.0" />
+      <edge source="K02" target="K05" id="6" weight="19.0" />
+      <edge source="K02" target="K06" id="7" weight="46.0" />
+      <edge source="K02" target="K07" id="8" weight="12.0" />
+      <edge source="K02" target="K08" id="9" weight="22.0" />
+      <edge source="K02" target="K13" id="10" weight="2.0" />
+      <edge source="K03" target="K02" id="11" weight="18.0" />
+      <edge source="K03" target="K04" id="12" weight="16.0" />
+      <edge source="K03" target="K05" id="13" weight="12.0" />
+      <edge source="K03" target="K06" id="14" weight="48.0" />
+      <edge source="K03" target="K07" id="15" weight="22.0" />
+      <edge source="K03" target="K08" id="16" weight="19.0" />
+      <edge source="K03" target="K13" id="17" weight="5.0" />
+      <edge source="K04" target="K02" id="18" weight="12.0" />
+      <edge source="K04" target="K03" id="19" weight="13.0" />
+      <edge source="K04" target="K05" id="20" weight="13.0" />
+      <edge source="K04" target="K06" id="21" weight="45.0" />
+      <edge source="K04" target="K07" id="22" weight="22.0" />
+      <edge source="K04" target="K08" id="23" weight="20.0" />
+      <edge source="K04" target="K13" id="24" weight="1.0" />
+      <edge source="K05" target="K02" id="25" weight="19.0" />
+      <edge source="K05" target="K03" id="26" weight="19.0" />
+      <edge source="K05" target="K04" id="27" weight="17.0" />
+      <edge source="K05" target="K06" id="28" weight="53.0" />
+      <edge source="K05" target="K07" id="29" weight="26.0" />
+      <edge source="K05" target="K08" id="30" weight="15.0" />
+      <edge source="K05" target="K13" id="31" weight="2.0" />
+      <edge source="K06" target="K02" id="32" weight="9.0" />
+      <edge source="K06" target="K03" id="33" weight="9.0" />
+      <edge source="K06" target="K04" id="34" weight="12.0" />
+      <edge source="K06" target="K05" id="35" weight="12.0" />
+      <edge source="K06" target="K07" id="36" weight="39.0" />
+      <edge source="K06" target="K08" id="37" weight="36.0" />
+      <edge source="K06" target="K09" id="38" weight="33.0" />
+      <edge source="K06" target="K10" id="39" weight="30.0" />
+      <edge source="K06" target="K11" id="40" weight="38.0" />
+      <edge source="K06" target="K14" id="41" weight="11.0" />
+      <edge source="K07" target="K02" id="42" weight="5.0" />
+      <edge source="K07" target="K03" id="43" weight="5.0" />
+      <edge source="K07" target="K04" id="44" weight="7.0" />
+      <edge source="K07" target="K05" id="45" weight="3.0" />
+      <edge source="K07" target="K06" id="46" weight="38.0" />
+      <edge source="K07" target="K08" id="47" weight="17.0" />
+      <edge source="K07" target="K09" id="48" weight="15.0" />
+      <edge source="K07" target="K10" id="49" weight="13.0" />
+      <edge source="K07" target="K11" id="50" weight="17.0" />
+      <edge source="K07" target="K13" id="51" weight="2.0" />
+      <edge source="K07" target="K14" id="52" weight="5.0" />
+      <edge source="K08" target="K02" id="53" weight="8.0" />
+      <edge source="K08" target="K03" id="54" weight="5.0" />
+      <edge source="K08" target="K04" id="55" weight="4.0" />
+      <edge source="K08" target="K05" id="56" weight="4.0" />
+      <edge source="K08" target="K06" id="57" weight="31.0" />
+      <edge source="K08" target="K07" id="58" weight="17.0" />
+      <edge source="K08" target="K09" id="59" weight="14.0" />
+      <edge source="K08" target="K10" id="60" weight="13.0" />
+      <edge source="K08" target="K11" id="61" weight="15.0" />
+      <edge source="K08" target="K13" id="62" weight="5.0" />
+      <edge source="K08" target="K14" id="63" weight="3.0" />
+      <edge source="K09" target="K06" id="64" weight="9.0" />
+      <edge source="K09" target="K07" id="65" weight="1.0" />
+      <edge source="K09" target="K08" id="66" weight="6.0" />
+      <edge source="K09" target="K10" id="67" weight="2.0" />
+      <edge source="K09" target="K11" id="68" weight="5.0" />
+      <edge source="K09" target="K13" id="69" weight="2.0" />
+      <edge source="K10" target="K06" id="70" weight="7.0" />
+      <edge source="K10" target="K07" id="71" weight="5.0" />
+      <edge source="K10" target="K08" id="72" weight="6.0" />
+      <edge source="K10" target="K09" id="73" weight="4.0" />
+      <edge source="K10" target="K11" id="74" weight="4.0" />
+      <edge source="K10" target="K13" id="75" weight="2.0" />
+      <edge source="K11" target="K06" id="76" weight="13.0" />
+      <edge source="K11" target="K07" id="77" weight="8.0" />
+      <edge source="K11" target="K08" id="78" weight="5.0" />
+      <edge source="K11" target="K09" id="79" weight="4.0" />
+      <edge source="K11" target="K10" id="80" weight="2.0" />
+      <edge source="K11" target="K13" id="81" weight="1.0" />
+      <edge source="K11" target="K14" id="82" weight="2.0" />
+      <edge source="K13" target="K02" id="83" weight="1.0" />
+      <edge source="K13" target="K04" id="84" weight="1.0" />
+      <edge source="K13" target="K05" id="85" weight="1.0" />
+      <edge source="K13" target="K07" id="86" weight="3.0" />
+      <edge source="K13" target="K09" id="87" weight="2.0" />
+      <edge source="K13" target="K11" id="88" weight="3.0" />
+      <edge source="K14" target="K06" id="89" weight="3.0" />
+      <edge source="K14" target="K11" id="90" weight="1.0" />
+    </edges>
+  </graph>
+</gexf>

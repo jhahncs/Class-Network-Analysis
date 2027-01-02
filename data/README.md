@@ -23,6 +23,18 @@
 
 열 이름 `Id`, `Label`, `Source`, `Target`, `Type`, `Weight`는 Gephi가 바로 알아보는 이름입니다. 내 데이터를 만들 때도 이 이름을 쓰면 불러오기가 쉽습니다.
 
+## gephi/ — 6주차 Gephi 연습용 GEXF
+
+`data/fields/`의 분야별 가상 데이터를 Gephi에서 바로 여는 파일로 만든 것입니다. `python3 data/gephi/make_gexf.py`로 다시 만듭니다.
+
+| 파일 | 내용 |
+|---|---|
+| `startup_collab.gexf` | 기업 60곳의 협력 네트워크(링크 119개, 고립 5곳). 속성 `업종`, `성장단계`. 6주차 공통 연습 파일 |
+| `library_coloan.gexf` | 도서 75권의 공동대출 네트워크(링크 574개). 속성 `주제` |
+| `event_contact.gexf` | 행사 참가자 70명의 명함 교환 네트워크(링크 170개, 고립 5명). 속성 `기관유형`, `참가이력` |
+| `sports_pass.gexf` | 선수 16명의 패스 네트워크(방향 있음, 링크 91개). 속성 `포지션` |
+| `agri_shipment.gexf` | 농가 60곳과 구매처 10곳의 출하 네트워크(방향 있음, 링크 106개). 속성 `지역`, `주작물`, `구매처유형` |
+
 ## fields/ — 분야별 예시 데이터
 
 기업 육성 기관(`startup/`), 대학 도서관(`library/`), 행사 기획·진행(`event/`), 스포츠 데이터 분석(`sports/`), 농업 빅데이터(`agri/`) 다섯 분야의 가상 데이터입니다. 파일 설명과 학기 중 찾아볼 질문은 [fields/README.md](fields/README.md)에 있습니다. `fields/generate.py`로 다시 만들 수 있습니다.

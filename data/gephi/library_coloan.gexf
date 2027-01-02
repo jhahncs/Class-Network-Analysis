@@ -1,0 +1,964 @@
+<?xml version='1.0' encoding='utf-8'?>
+<gexf xmlns="http://www.gexf.net/1.2draft" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.gexf.net/1.2draft http://www.gexf.net/1.2draft/gexf.xsd" version="1.2">
+  <meta lastmodifieddate="2027-01-02">
+    <creator>NetworkX 3.7</creator>
+  </meta>
+  <graph defaultedgetype="undirected" mode="static" name="">
+    <attributes mode="static" class="node">
+      <attribute id="0" title="주제" type="string" />
+    </attributes>
+    <nodes>
+      <node id="B001" label="도서001">
+        <attvalues>
+          <attvalue for="0" value="경영" />
+        </attvalues>
+      </node>
+      <node id="B002" label="도서002">
+        <attvalues>
+          <attvalue for="0" value="경영" />
+        </attvalues>
+      </node>
+      <node id="B003" label="도서003">
+        <attvalues>
+          <attvalue for="0" value="경영" />
+        </attvalues>
+      </node>
+      <node id="B004" label="도서004">
+        <attvalues>
+          <attvalue for="0" value="경영" />
+        </attvalues>
+      </node>
+      <node id="B005" label="도서005">
+        <attvalues>
+          <attvalue for="0" value="경영" />
+        </attvalues>
+      </node>
+      <node id="B006" label="도서006">
+        <attvalues>
+          <attvalue for="0" value="경영" />
+        </attvalues>
+      </node>
+      <node id="B007" label="도서007">
+        <attvalues>
+          <attvalue for="0" value="경영" />
+        </attvalues>
+      </node>
+      <node id="B008" label="도서008">
+        <attvalues>
+          <attvalue for="0" value="경영" />
+        </attvalues>
+      </node>
+      <node id="B009" label="도서009">
+        <attvalues>
+          <attvalue for="0" value="경영" />
+        </attvalues>
+      </node>
+      <node id="B010" label="도서010">
+        <attvalues>
+          <attvalue for="0" value="경영" />
+        </attvalues>
+      </node>
+      <node id="B011" label="도서011">
+        <attvalues>
+          <attvalue for="0" value="경영" />
+        </attvalues>
+      </node>
+      <node id="B012" label="도서012">
+        <attvalues>
+          <attvalue for="0" value="경영" />
+        </attvalues>
+      </node>
+      <node id="B013" label="도서013">
+        <attvalues>
+          <attvalue for="0" value="컴퓨터" />
+        </attvalues>
+      </node>
+      <node id="B014" label="도서014">
+        <attvalues>
+          <attvalue for="0" value="컴퓨터" />
+        </attvalues>
+      </node>
+      <node id="B015" label="도서015">
+        <attvalues>
+          <attvalue for="0" value="컴퓨터" />
+        </attvalues>
+      </node>
+      <node id="B016" label="도서016">
+        <attvalues>
+          <attvalue for="0" value="컴퓨터" />
+        </attvalues>
+      </node>
+      <node id="B017" label="도서017">
+        <attvalues>
+          <attvalue for="0" value="컴퓨터" />
+        </attvalues>
+      </node>
+      <node id="B018" label="도서018">
+        <attvalues>
+          <attvalue for="0" value="컴퓨터" />
+        </attvalues>
+      </node>
+      <node id="B019" label="도서019">
+        <attvalues>
+          <attvalue for="0" value="컴퓨터" />
+        </attvalues>
+      </node>
+      <node id="B020" label="도서020">
+        <attvalues>
+          <attvalue for="0" value="컴퓨터" />
+        </attvalues>
+      </node>
+      <node id="B021" label="도서021">
+        <attvalues>
+          <attvalue for="0" value="컴퓨터" />
+        </attvalues>
+      </node>
+      <node id="B022" label="도서022">
+        <attvalues>
+          <attvalue for="0" value="컴퓨터" />
+        </attvalues>
+      </node>
+      <node id="B023" label="도서023">
+        <attvalues>
+          <attvalue for="0" value="컴퓨터" />
+        </attvalues>
+      </node>
+      <node id="B024" label="도서024">
+        <attvalues>
+          <attvalue for="0" value="컴퓨터" />
+        </attvalues>
+      </node>
+      <node id="B025" label="도서025">
+        <attvalues>
+          <attvalue for="0" value="관광" />
+        </attvalues>
+      </node>
+      <node id="B026" label="도서026">
+        <attvalues>
+          <attvalue for="0" value="관광" />
+        </attvalues>
+      </node>
+      <node id="B027" label="도서027">
+        <attvalues>
+          <attvalue for="0" value="관광" />
+        </attvalues>
+      </node>
+      <node id="B028" label="도서028">
+        <attvalues>
+          <attvalue for="0" value="관광" />
+        </attvalues>
+      </node>
+      <node id="B029" label="도서029">
+        <attvalues>
+          <attvalue for="0" value="관광" />
+        </attvalues>
+      </node>
+      <node id="B030" label="도서030">
+        <attvalues>
+          <attvalue for="0" value="관광" />
+        </attvalues>
+      </node>
+      <node id="B031" label="도서031">
+        <attvalues>
+          <attvalue for="0" value="관광" />
+        </attvalues>
+      </node>
+      <node id="B032" label="도서032">
+        <attvalues>
+          <attvalue for="0" value="관광" />
+        </attvalues>
+      </node>
+      <node id="B033" label="도서033">
+        <attvalues>
+          <attvalue for="0" value="관광" />
+        </attvalues>
+      </node>
+      <node id="B034" label="도서034">
+        <attvalues>
+          <attvalue for="0" value="관광" />
+        </attvalues>
+      </node>
+      <node id="B035" label="도서035">
+        <attvalues>
+          <attvalue for="0" value="관광" />
+        </attvalues>
+      </node>
+      <node id="B036" label="도서036">
+        <attvalues>
+          <attvalue for="0" value="관광" />
+        </attvalues>
+      </node>
+      <node id="B037" label="도서037">
+        <attvalues>
+          <attvalue for="0" value="농학" />
+        </attvalues>
+      </node>
+      <node id="B038" label="도서038">
+        <attvalues>
+          <attvalue for="0" value="농학" />
+        </attvalues>
+      </node>
+      <node id="B039" label="도서039">
+        <attvalues>
+          <attvalue for="0" value="농학" />
+        </attvalues>
+      </node>
+      <node id="B040" label="도서040">
+        <attvalues>
+          <attvalue for="0" value="농학" />
+        </attvalues>
+      </node>
+      <node id="B041" label="도서041">
+        <attvalues>
+          <attvalue for="0" value="농학" />
+        </attvalues>
+      </node>
+      <node id="B042" label="도서042">
+        <attvalues>
+          <attvalue for="0" value="농학" />
+        </attvalues>
+      </node>
+      <node id="B043" label="도서043">
+        <attvalues>
+          <attvalue for="0" value="농학" />
+        </attvalues>
+      </node>
+      <node id="B044" label="도서044">
+        <attvalues>
+          <attvalue for="0" value="농학" />
+        </attvalues>
+      </node>
+      <node id="B045" label="도서045">
+        <attvalues>
+          <attvalue for="0" value="농학" />
+        </attvalues>
+      </node>
+      <node id="B046" label="도서046">
+        <attvalues>
+          <attvalue for="0" value="농학" />
+        </attvalues>
+      </node>
+      <node id="B047" label="도서047">
+        <attvalues>
+          <attvalue for="0" value="농학" />
+        </attvalues>
+      </node>
+      <node id="B048" label="도서048">
+        <attvalues>
+          <attvalue for="0" value="농학" />
+        </attvalues>
+      </node>
+      <node id="B049" label="도서049">
+        <attvalues>
+          <attvalue for="0" value="통계" />
+        </attvalues>
+      </node>
+      <node id="B050" label="도서050">
+        <attvalues>
+          <attvalue for="0" value="통계" />
+        </attvalues>
+      </node>
+      <node id="B051" label="도서051">
+        <attvalues>
+          <attvalue for="0" value="통계" />
+        </attvalues>
+      </node>
+      <node id="B052" label="도서052">
+        <attvalues>
+          <attvalue for="0" value="통계" />
+        </attvalues>
+      </node>
+      <node id="B053" label="도서053">
+        <attvalues>
+          <attvalue for="0" value="통계" />
+        </attvalues>
+      </node>
+      <node id="B054" label="도서054">
+        <attvalues>
+          <attvalue for="0" value="통계" />
+        </attvalues>
+      </node>
+      <node id="B055" label="도서055">
+        <attvalues>
+          <attvalue for="0" value="통계" />
+        </attvalues>
+      </node>
+      <node id="B056" label="도서056">
+        <attvalues>
+          <attvalue for="0" value="통계" />
+        </attvalues>
+      </node>
+      <node id="B057" label="도서057">
+        <attvalues>
+          <attvalue for="0" value="통계" />
+        </attvalues>
+      </node>
+      <node id="B058" label="도서058">
+        <attvalues>
+          <attvalue for="0" value="통계" />
+        </attvalues>
+      </node>
+      <node id="B059" label="도서059">
+        <attvalues>
+          <attvalue for="0" value="통계" />
+        </attvalues>
+      </node>
+      <node id="B060" label="도서060">
+        <attvalues>
+          <attvalue for="0" value="통계" />
+        </attvalues>
+      </node>
+      <node id="B061" label="도서061">
+        <attvalues>
+          <attvalue for="0" value="디자인" />
+        </attvalues>
+      </node>
+      <node id="B062" label="도서062">
+        <attvalues>
+          <attvalue for="0" value="디자인" />
+        </attvalues>
+      </node>
+      <node id="B063" label="도서063">
+        <attvalues>
+          <attvalue for="0" value="디자인" />
+        </attvalues>
+      </node>
+      <node id="B064" label="도서064">
+        <attvalues>
+          <attvalue for="0" value="디자인" />
+        </attvalues>
+      </node>
+      <node id="B065" label="도서065">
+        <attvalues>
+          <attvalue for="0" value="디자인" />
+        </attvalues>
+      </node>
+      <node id="B066" label="도서066">
+        <attvalues>
+          <attvalue for="0" value="디자인" />
+        </attvalues>
+      </node>
+      <node id="B067" label="도서067">
+        <attvalues>
+          <attvalue for="0" value="디자인" />
+        </attvalues>
+      </node>
+      <node id="B068" label="도서068">
+        <attvalues>
+          <attvalue for="0" value="디자인" />
+        </attvalues>
+      </node>
+      <node id="B069" label="도서069">
+        <attvalues>
+          <attvalue for="0" value="디자인" />
+        </attvalues>
+      </node>
+      <node id="B070" label="도서070">
+        <attvalues>
+          <attvalue for="0" value="디자인" />
+        </attvalues>
+      </node>
+      <node id="B071" label="도서071">
+        <attvalues>
+          <attvalue for="0" value="디자인" />
+        </attvalues>
+      </node>
+      <node id="B072" label="도서072">
+        <attvalues>
+          <attvalue for="0" value="디자인" />
+        </attvalues>
+      </node>
+      <node id="B901" label="도서901(데이터분석 입문)">
+        <attvalues>
+          <attvalue for="0" value="융합" />
+        </attvalues>
+      </node>
+      <node id="B902" label="도서902(디자인 씽킹)">
+        <attvalues>
+          <attvalue for="0" value="융합" />
+        </attvalues>
+      </node>
+      <node id="B903" label="도서903(스마트농업과 데이터)">
+        <attvalues>
+          <attvalue for="0" value="융합" />
+        </attvalues>
+      </node>
+    </nodes>
+    <edges>
+      <edge source="B001" target="B002" id="0" weight="1.0" />
+      <edge source="B001" target="B003" id="1" weight="4.0" />
+      <edge source="B001" target="B004" id="2" weight="1.0" />
+      <edge source="B001" target="B005" id="3" weight="3.0" />
+      <edge source="B001" target="B006" id="4" weight="2.0" />
+      <edge source="B001" target="B007" id="5" weight="1.0" />
+      <edge source="B001" target="B008" id="6" weight="3.0" />
+      <edge source="B001" target="B009" id="7" weight="5.0" />
+      <edge source="B001" target="B010" id="8" weight="2.0" />
+      <edge source="B001" target="B011" id="9" weight="1.0" />
+      <edge source="B001" target="B012" id="10" weight="3.0" />
+      <edge source="B001" target="B028" id="11" weight="1.0" />
+      <edge source="B001" target="B037" id="12" weight="1.0" />
+      <edge source="B001" target="B038" id="13" weight="1.0" />
+      <edge source="B001" target="B044" id="14" weight="1.0" />
+      <edge source="B001" target="B048" id="15" weight="1.0" />
+      <edge source="B001" target="B901" id="16" weight="1.0" />
+      <edge source="B001" target="B902" id="17" weight="2.0" />
+      <edge source="B001" target="B903" id="18" weight="1.0" />
+      <edge source="B002" target="B003" id="19" weight="1.0" />
+      <edge source="B002" target="B004" id="20" weight="4.0" />
+      <edge source="B002" target="B005" id="21" weight="2.0" />
+      <edge source="B002" target="B006" id="22" weight="2.0" />
+      <edge source="B002" target="B007" id="23" weight="2.0" />
+      <edge source="B002" target="B008" id="24" weight="1.0" />
+      <edge source="B002" target="B009" id="25" weight="2.0" />
+      <edge source="B002" target="B010" id="26" weight="5.0" />
+      <edge source="B002" target="B011" id="27" weight="3.0" />
+      <edge source="B002" target="B012" id="28" weight="3.0" />
+      <edge source="B002" target="B019" id="29" weight="1.0" />
+      <edge source="B002" target="B042" id="30" weight="1.0" />
+      <edge source="B002" target="B061" id="31" weight="1.0" />
+      <edge source="B002" target="B067" id="32" weight="1.0" />
+      <edge source="B002" target="B068" id="33" weight="1.0" />
+      <edge source="B002" target="B901" id="34" weight="3.0" />
+      <edge source="B002" target="B902" id="35" weight="5.0" />
+      <edge source="B003" target="B004" id="36" weight="2.0" />
+      <edge source="B003" target="B005" id="37" weight="2.0" />
+      <edge source="B003" target="B006" id="38" weight="1.0" />
+      <edge source="B003" target="B007" id="39" weight="5.0" />
+      <edge source="B003" target="B008" id="40" weight="3.0" />
+      <edge source="B003" target="B009" id="41" weight="4.0" />
+      <edge source="B003" target="B010" id="42" weight="2.0" />
+      <edge source="B003" target="B012" id="43" weight="3.0" />
+      <edge source="B003" target="B037" id="44" weight="1.0" />
+      <edge source="B003" target="B053" id="45" weight="1.0" />
+      <edge source="B003" target="B901" id="46" weight="1.0" />
+      <edge source="B003" target="B902" id="47" weight="2.0" />
+      <edge source="B004" target="B005" id="48" weight="5.0" />
+      <edge source="B004" target="B006" id="49" weight="1.0" />
+      <edge source="B004" target="B007" id="50" weight="4.0" />
+      <edge source="B004" target="B008" id="51" weight="1.0" />
+      <edge source="B004" target="B009" id="52" weight="3.0" />
+      <edge source="B004" target="B010" id="53" weight="3.0" />
+      <edge source="B004" target="B012" id="54" weight="1.0" />
+      <edge source="B004" target="B037" id="55" weight="1.0" />
+      <edge source="B004" target="B065" id="56" weight="1.0" />
+      <edge source="B004" target="B901" id="57" weight="4.0" />
+      <edge source="B004" target="B902" id="58" weight="4.0" />
+      <edge source="B005" target="B007" id="59" weight="4.0" />
+      <edge source="B005" target="B008" id="60" weight="1.0" />
+      <edge source="B005" target="B009" id="61" weight="3.0" />
+      <edge source="B005" target="B010" id="62" weight="2.0" />
+      <edge source="B005" target="B011" id="63" weight="1.0" />
+      <edge source="B005" target="B012" id="64" weight="1.0" />
+      <edge source="B005" target="B028" id="65" weight="1.0" />
+      <edge source="B005" target="B034" id="66" weight="1.0" />
+      <edge source="B005" target="B901" id="67" weight="4.0" />
+      <edge source="B005" target="B902" id="68" weight="3.0" />
+      <edge source="B006" target="B007" id="69" weight="2.0" />
+      <edge source="B006" target="B009" id="70" weight="4.0" />
+      <edge source="B006" target="B010" id="71" weight="2.0" />
+      <edge source="B006" target="B011" id="72" weight="2.0" />
+      <edge source="B006" target="B012" id="73" weight="4.0" />
+      <edge source="B006" target="B038" id="74" weight="1.0" />
+      <edge source="B006" target="B072" id="75" weight="1.0" />
+      <edge source="B006" target="B901" id="76" weight="3.0" />
+      <edge source="B006" target="B902" id="77" weight="4.0" />
+      <edge source="B007" target="B008" id="78" weight="1.0" />
+      <edge source="B007" target="B009" id="79" weight="2.0" />
+      <edge source="B007" target="B010" id="80" weight="3.0" />
+      <edge source="B007" target="B012" id="81" weight="3.0" />
+      <edge source="B007" target="B034" id="82" weight="1.0" />
+      <edge source="B007" target="B901" id="83" weight="2.0" />
+      <edge source="B007" target="B902" id="84" weight="2.0" />
+      <edge source="B008" target="B009" id="85" weight="5.0" />
+      <edge source="B008" target="B010" id="86" weight="3.0" />
+      <edge source="B008" target="B012" id="87" weight="3.0" />
+      <edge source="B008" target="B029" id="88" weight="1.0" />
+      <edge source="B008" target="B036" id="89" weight="1.0" />
+      <edge source="B008" target="B053" id="90" weight="1.0" />
+      <edge source="B008" target="B901" id="91" weight="2.0" />
+      <edge source="B008" target="B902" id="92" weight="3.0" />
+      <edge source="B009" target="B010" id="93" weight="2.0" />
+      <edge source="B009" target="B012" id="94" weight="2.0" />
+      <edge source="B009" target="B037" id="95" weight="1.0" />
+      <edge source="B009" target="B038" id="96" weight="1.0" />
+      <edge source="B009" target="B901" id="97" weight="2.0" />
+      <edge source="B009" target="B902" id="98" weight="3.0" />
+      <edge source="B010" target="B011" id="99" weight="3.0" />
+      <edge source="B010" target="B012" id="100" weight="2.0" />
+      <edge source="B010" target="B019" id="101" weight="1.0" />
+      <edge source="B010" target="B028" id="102" weight="1.0" />
+      <edge source="B010" target="B042" id="103" weight="1.0" />
+      <edge source="B010" target="B063" id="104" weight="1.0" />
+      <edge source="B010" target="B064" id="105" weight="1.0" />
+      <edge source="B010" target="B069" id="106" weight="1.0" />
+      <edge source="B010" target="B901" id="107" weight="4.0" />
+      <edge source="B010" target="B902" id="108" weight="1.0" />
+      <edge source="B011" target="B012" id="109" weight="2.0" />
+      <edge source="B011" target="B019" id="110" weight="1.0" />
+      <edge source="B011" target="B901" id="111" weight="1.0" />
+      <edge source="B011" target="B902" id="112" weight="2.0" />
+      <edge source="B012" target="B019" id="113" weight="1.0" />
+      <edge source="B012" target="B038" id="114" weight="1.0" />
+      <edge source="B012" target="B053" id="115" weight="1.0" />
+      <edge source="B012" target="B902" id="116" weight="3.0" />
+      <edge source="B013" target="B014" id="117" weight="1.0" />
+      <edge source="B013" target="B015" id="118" weight="4.0" />
+      <edge source="B013" target="B016" id="119" weight="1.0" />
+      <edge source="B013" target="B017" id="120" weight="2.0" />
+      <edge source="B013" target="B018" id="121" weight="2.0" />
+      <edge source="B013" target="B019" id="122" weight="1.0" />
+      <edge source="B013" target="B020" id="123" weight="4.0" />
+      <edge source="B013" target="B022" id="124" weight="3.0" />
+      <edge source="B013" target="B023" id="125" weight="1.0" />
+      <edge source="B013" target="B024" id="126" weight="3.0" />
+      <edge source="B013" target="B058" id="127" weight="1.0" />
+      <edge source="B013" target="B060" id="128" weight="1.0" />
+      <edge source="B013" target="B068" id="129" weight="1.0" />
+      <edge source="B013" target="B901" id="130" weight="2.0" />
+      <edge source="B013" target="B903" id="131" weight="3.0" />
+      <edge source="B014" target="B015" id="132" weight="1.0" />
+      <edge source="B014" target="B016" id="133" weight="3.0" />
+      <edge source="B014" target="B017" id="134" weight="2.0" />
+      <edge source="B014" target="B018" id="135" weight="1.0" />
+      <edge source="B014" target="B019" id="136" weight="2.0" />
+      <edge source="B014" target="B020" id="137" weight="2.0" />
+      <edge source="B014" target="B021" id="138" weight="1.0" />
+      <edge source="B014" target="B022" id="139" weight="3.0" />
+      <edge source="B014" target="B023" id="140" weight="2.0" />
+      <edge source="B014" target="B024" id="141" weight="2.0" />
+      <edge source="B014" target="B043" id="142" weight="1.0" />
+      <edge source="B014" target="B070" id="143" weight="1.0" />
+      <edge source="B014" target="B901" id="144" weight="3.0" />
+      <edge source="B014" target="B903" id="145" weight="2.0" />
+      <edge source="B015" target="B016" id="146" weight="2.0" />
+      <edge source="B015" target="B017" id="147" weight="3.0" />
+      <edge source="B015" target="B018" id="148" weight="7.0" />
+      <edge source="B015" target="B019" id="149" weight="1.0" />
+      <edge source="B015" target="B020" id="150" weight="2.0" />
+      <edge source="B015" target="B022" id="151" weight="3.0" />
+      <edge source="B015" target="B023" id="152" weight="4.0" />
+      <edge source="B015" target="B024" id="153" weight="4.0" />
+      <edge source="B015" target="B068" id="154" weight="1.0" />
+      <edge source="B015" target="B070" id="155" weight="1.0" />
+      <edge source="B015" target="B901" id="156" weight="3.0" />
+      <edge source="B015" target="B903" id="157" weight="4.0" />
+      <edge source="B016" target="B017" id="158" weight="4.0" />
+      <edge source="B016" target="B018" id="159" weight="1.0" />
+      <edge source="B016" target="B019" id="160" weight="1.0" />
+      <edge source="B016" target="B020" id="161" weight="1.0" />
+      <edge source="B016" target="B022" id="162" weight="1.0" />
+      <edge source="B016" target="B023" id="163" weight="2.0" />
+      <edge source="B016" target="B040" id="164" weight="1.0" />
+      <edge source="B016" target="B068" id="165" weight="1.0" />
+      <edge source="B016" target="B901" id="166" weight="1.0" />
+      <edge source="B016" target="B903" id="167" weight="2.0" />
+      <edge source="B017" target="B018" id="168" weight="2.0" />
+      <edge source="B017" target="B020" id="169" weight="3.0" />
+      <edge source="B017" target="B021" id="170" weight="1.0" />
+      <edge source="B017" target="B022" id="171" weight="3.0" />
+      <edge source="B017" target="B023" id="172" weight="4.0" />
+      <edge source="B017" target="B024" id="173" weight="6.0" />
+      <edge source="B017" target="B042" id="174" weight="1.0" />
+      <edge source="B017" target="B058" id="175" weight="1.0" />
+      <edge source="B017" target="B901" id="176" weight="3.0" />
+      <edge source="B017" target="B903" id="177" weight="5.0" />
+      <edge source="B018" target="B019" id="178" weight="2.0" />
+      <edge source="B018" target="B020" id="179" weight="1.0" />
+      <edge source="B018" target="B021" id="180" weight="1.0" />
+      <edge source="B018" target="B023" id="181" weight="1.0" />
+      <edge source="B018" target="B024" id="182" weight="5.0" />
+      <edge source="B018" target="B026" id="183" weight="1.0" />
+      <edge source="B018" target="B029" id="184" weight="1.0" />
+      <edge source="B018" target="B030" id="185" weight="1.0" />
+      <edge source="B018" target="B036" id="186" weight="1.0" />
+      <edge source="B018" target="B063" id="187" weight="1.0" />
+      <edge source="B018" target="B068" id="188" weight="1.0" />
+      <edge source="B018" target="B070" id="189" weight="1.0" />
+      <edge source="B018" target="B901" id="190" weight="2.0" />
+      <edge source="B018" target="B902" id="191" weight="1.0" />
+      <edge source="B018" target="B903" id="192" weight="2.0" />
+      <edge source="B019" target="B020" id="193" weight="1.0" />
+      <edge source="B019" target="B022" id="194" weight="1.0" />
+      <edge source="B019" target="B070" id="195" weight="1.0" />
+      <edge source="B019" target="B901" id="196" weight="3.0" />
+      <edge source="B020" target="B021" id="197" weight="2.0" />
+      <edge source="B020" target="B022" id="198" weight="3.0" />
+      <edge source="B020" target="B023" id="199" weight="2.0" />
+      <edge source="B020" target="B024" id="200" weight="3.0" />
+      <edge source="B020" target="B039" id="201" weight="1.0" />
+      <edge source="B020" target="B042" id="202" weight="1.0" />
+      <edge source="B020" target="B901" id="203" weight="2.0" />
+      <edge source="B020" target="B903" id="204" weight="2.0" />
+      <edge source="B021" target="B023" id="205" weight="2.0" />
+      <edge source="B021" target="B024" id="206" weight="2.0" />
+      <edge source="B021" target="B039" id="207" weight="1.0" />
+      <edge source="B021" target="B042" id="208" weight="1.0" />
+      <edge source="B021" target="B063" id="209" weight="1.0" />
+      <edge source="B021" target="B901" id="210" weight="1.0" />
+      <edge source="B021" target="B903" id="211" weight="1.0" />
+      <edge source="B022" target="B024" id="212" weight="3.0" />
+      <edge source="B022" target="B062" id="213" weight="1.0" />
+      <edge source="B022" target="B064" id="214" weight="1.0" />
+      <edge source="B022" target="B071" id="215" weight="1.0" />
+      <edge source="B022" target="B901" id="216" weight="4.0" />
+      <edge source="B022" target="B903" id="217" weight="4.0" />
+      <edge source="B023" target="B024" id="218" weight="2.0" />
+      <edge source="B023" target="B027" id="219" weight="1.0" />
+      <edge source="B023" target="B030" id="220" weight="1.0" />
+      <edge source="B023" target="B039" id="221" weight="1.0" />
+      <edge source="B023" target="B901" id="222" weight="4.0" />
+      <edge source="B023" target="B903" id="223" weight="5.0" />
+      <edge source="B024" target="B039" id="224" weight="1.0" />
+      <edge source="B024" target="B050" id="225" weight="1.0" />
+      <edge source="B024" target="B054" id="226" weight="1.0" />
+      <edge source="B024" target="B055" id="227" weight="1.0" />
+      <edge source="B024" target="B057" id="228" weight="1.0" />
+      <edge source="B024" target="B063" id="229" weight="1.0" />
+      <edge source="B024" target="B065" id="230" weight="1.0" />
+      <edge source="B024" target="B901" id="231" weight="4.0" />
+      <edge source="B024" target="B903" id="232" weight="5.0" />
+      <edge source="B025" target="B026" id="233" weight="3.0" />
+      <edge source="B025" target="B028" id="234" weight="1.0" />
+      <edge source="B025" target="B029" id="235" weight="3.0" />
+      <edge source="B025" target="B030" id="236" weight="2.0" />
+      <edge source="B025" target="B031" id="237" weight="3.0" />
+      <edge source="B025" target="B032" id="238" weight="3.0" />
+      <edge source="B025" target="B033" id="239" weight="1.0" />
+      <edge source="B025" target="B034" id="240" weight="2.0" />
+      <edge source="B025" target="B035" id="241" weight="3.0" />
+      <edge source="B025" target="B036" id="242" weight="2.0" />
+      <edge source="B025" target="B055" id="243" weight="1.0" />
+      <edge source="B025" target="B061" id="244" weight="2.0" />
+      <edge source="B025" target="B069" id="245" weight="1.0" />
+      <edge source="B025" target="B901" id="246" weight="1.0" />
+      <edge source="B025" target="B902" id="247" weight="4.0" />
+      <edge source="B026" target="B028" id="248" weight="1.0" />
+      <edge source="B026" target="B029" id="249" weight="2.0" />
+      <edge source="B026" target="B030" id="250" weight="2.0" />
+      <edge source="B026" target="B031" id="251" weight="2.0" />
+      <edge source="B026" target="B032" id="252" weight="4.0" />
+      <edge source="B026" target="B033" id="253" weight="3.0" />
+      <edge source="B026" target="B034" id="254" weight="5.0" />
+      <edge source="B026" target="B036" id="255" weight="7.0" />
+      <edge source="B026" target="B042" id="256" weight="1.0" />
+      <edge source="B026" target="B043" id="257" weight="1.0" />
+      <edge source="B026" target="B045" id="258" weight="1.0" />
+      <edge source="B026" target="B061" id="259" weight="1.0" />
+      <edge source="B026" target="B072" id="260" weight="1.0" />
+      <edge source="B026" target="B902" id="261" weight="4.0" />
+      <edge source="B027" target="B028" id="262" weight="1.0" />
+      <edge source="B027" target="B029" id="263" weight="3.0" />
+      <edge source="B027" target="B030" id="264" weight="3.0" />
+      <edge source="B027" target="B031" id="265" weight="2.0" />
+      <edge source="B027" target="B032" id="266" weight="2.0" />
+      <edge source="B027" target="B033" id="267" weight="7.0" />
+      <edge source="B027" target="B035" id="268" weight="4.0" />
+      <edge source="B027" target="B036" id="269" weight="1.0" />
+      <edge source="B027" target="B902" id="270" weight="3.0" />
+      <edge source="B028" target="B029" id="271" weight="2.0" />
+      <edge source="B028" target="B031" id="272" weight="2.0" />
+      <edge source="B028" target="B033" id="273" weight="1.0" />
+      <edge source="B028" target="B034" id="274" weight="2.0" />
+      <edge source="B028" target="B035" id="275" weight="1.0" />
+      <edge source="B028" target="B037" id="276" weight="1.0" />
+      <edge source="B028" target="B041" id="277" weight="1.0" />
+      <edge source="B028" target="B043" id="278" weight="1.0" />
+      <edge source="B028" target="B046" id="279" weight="1.0" />
+      <edge source="B028" target="B061" id="280" weight="1.0" />
+      <edge source="B028" target="B901" id="281" weight="1.0" />
+      <edge source="B028" target="B902" id="282" weight="1.0" />
+      <edge source="B029" target="B030" id="283" weight="2.0" />
+      <edge source="B029" target="B031" id="284" weight="2.0" />
+      <edge source="B029" target="B032" id="285" weight="1.0" />
+      <edge source="B029" target="B033" id="286" weight="6.0" />
+      <edge source="B029" target="B034" id="287" weight="3.0" />
+      <edge source="B029" target="B035" id="288" weight="2.0" />
+      <edge source="B029" target="B036" id="289" weight="5.0" />
+      <edge source="B029" target="B061" id="290" weight="1.0" />
+      <edge source="B029" target="B902" id="291" weight="2.0" />
+      <edge source="B030" target="B031" id="292" weight="1.0" />
+      <edge source="B030" target="B033" id="293" weight="2.0" />
+      <edge source="B030" target="B034" id="294" weight="1.0" />
+      <edge source="B030" target="B035" id="295" weight="2.0" />
+      <edge source="B030" target="B036" id="296" weight="4.0" />
+      <edge source="B030" target="B902" id="297" weight="4.0" />
+      <edge source="B031" target="B032" id="298" weight="3.0" />
+      <edge source="B031" target="B033" id="299" weight="4.0" />
+      <edge source="B031" target="B034" id="300" weight="1.0" />
+      <edge source="B031" target="B035" id="301" weight="1.0" />
+      <edge source="B031" target="B036" id="302" weight="1.0" />
+      <edge source="B031" target="B049" id="303" weight="1.0" />
+      <edge source="B031" target="B052" id="304" weight="1.0" />
+      <edge source="B031" target="B054" id="305" weight="1.0" />
+      <edge source="B031" target="B060" id="306" weight="1.0" />
+      <edge source="B031" target="B072" id="307" weight="1.0" />
+      <edge source="B031" target="B902" id="308" weight="3.0" />
+      <edge source="B032" target="B033" id="309" weight="4.0" />
+      <edge source="B032" target="B034" id="310" weight="4.0" />
+      <edge source="B032" target="B035" id="311" weight="1.0" />
+      <edge source="B032" target="B036" id="312" weight="3.0" />
+      <edge source="B032" target="B061" id="313" weight="1.0" />
+      <edge source="B032" target="B902" id="314" weight="4.0" />
+      <edge source="B033" target="B034" id="315" weight="3.0" />
+      <edge source="B033" target="B035" id="316" weight="3.0" />
+      <edge source="B033" target="B036" id="317" weight="6.0" />
+      <edge source="B033" target="B049" id="318" weight="1.0" />
+      <edge source="B033" target="B901" id="319" weight="1.0" />
+      <edge source="B033" target="B902" id="320" weight="5.0" />
+      <edge source="B034" target="B035" id="321" weight="2.0" />
+      <edge source="B034" target="B036" id="322" weight="6.0" />
+      <edge source="B034" target="B061" id="323" weight="1.0" />
+      <edge source="B035" target="B036" id="324" weight="1.0" />
+      <edge source="B035" target="B902" id="325" weight="4.0" />
+      <edge source="B036" target="B061" id="326" weight="1.0" />
+      <edge source="B036" target="B902" id="327" weight="5.0" />
+      <edge source="B037" target="B038" id="328" weight="2.0" />
+      <edge source="B037" target="B039" id="329" weight="1.0" />
+      <edge source="B037" target="B040" id="330" weight="2.0" />
+      <edge source="B037" target="B041" id="331" weight="8.0" />
+      <edge source="B037" target="B042" id="332" weight="2.0" />
+      <edge source="B037" target="B043" id="333" weight="3.0" />
+      <edge source="B037" target="B044" id="334" weight="3.0" />
+      <edge source="B037" target="B045" id="335" weight="3.0" />
+      <edge source="B037" target="B046" id="336" weight="4.0" />
+      <edge source="B037" target="B047" id="337" weight="3.0" />
+      <edge source="B037" target="B048" id="338" weight="2.0" />
+      <edge source="B037" target="B903" id="339" weight="6.0" />
+      <edge source="B038" target="B039" id="340" weight="2.0" />
+      <edge source="B038" target="B040" id="341" weight="4.0" />
+      <edge source="B038" target="B041" id="342" weight="4.0" />
+      <edge source="B038" target="B042" id="343" weight="3.0" />
+      <edge source="B038" target="B043" id="344" weight="3.0" />
+      <edge source="B038" target="B044" id="345" weight="1.0" />
+      <edge source="B038" target="B046" id="346" weight="2.0" />
+      <edge source="B038" target="B047" id="347" weight="1.0" />
+      <edge source="B038" target="B048" id="348" weight="1.0" />
+      <edge source="B038" target="B050" id="349" weight="1.0" />
+      <edge source="B038" target="B902" id="350" weight="1.0" />
+      <edge source="B038" target="B903" id="351" weight="5.0" />
+      <edge source="B039" target="B040" id="352" weight="2.0" />
+      <edge source="B039" target="B041" id="353" weight="1.0" />
+      <edge source="B039" target="B042" id="354" weight="1.0" />
+      <edge source="B039" target="B044" id="355" weight="1.0" />
+      <edge source="B039" target="B045" id="356" weight="1.0" />
+      <edge source="B039" target="B047" id="357" weight="2.0" />
+      <edge source="B039" target="B065" id="358" weight="1.0" />
+      <edge source="B039" target="B066" id="359" weight="1.0" />
+      <edge source="B039" target="B068" id="360" weight="1.0" />
+      <edge source="B039" target="B901" id="361" weight="1.0" />
+      <edge source="B039" target="B902" id="362" weight="1.0" />
+      <edge source="B039" target="B903" id="363" weight="2.0" />
+      <edge source="B040" target="B041" id="364" weight="2.0" />
+      <edge source="B040" target="B042" id="365" weight="1.0" />
+      <edge source="B040" target="B043" id="366" weight="2.0" />
+      <edge source="B040" target="B044" id="367" weight="1.0" />
+      <edge source="B040" target="B045" id="368" weight="2.0" />
+      <edge source="B040" target="B046" id="369" weight="2.0" />
+      <edge source="B040" target="B048" id="370" weight="3.0" />
+      <edge source="B040" target="B050" id="371" weight="1.0" />
+      <edge source="B040" target="B057" id="372" weight="1.0" />
+      <edge source="B040" target="B903" id="373" weight="1.0" />
+      <edge source="B041" target="B042" id="374" weight="3.0" />
+      <edge source="B041" target="B043" id="375" weight="3.0" />
+      <edge source="B041" target="B044" id="376" weight="3.0" />
+      <edge source="B041" target="B045" id="377" weight="4.0" />
+      <edge source="B041" target="B046" id="378" weight="4.0" />
+      <edge source="B041" target="B047" id="379" weight="1.0" />
+      <edge source="B041" target="B048" id="380" weight="1.0" />
+      <edge source="B041" target="B071" id="381" weight="1.0" />
+      <edge source="B041" target="B903" id="382" weight="5.0" />
+      <edge source="B042" target="B043" id="383" weight="3.0" />
+      <edge source="B042" target="B045" id="384" weight="3.0" />
+      <edge source="B042" target="B046" id="385" weight="1.0" />
+      <edge source="B042" target="B047" id="386" weight="4.0" />
+      <edge source="B042" target="B048" id="387" weight="3.0" />
+      <edge source="B042" target="B057" id="388" weight="1.0" />
+      <edge source="B042" target="B071" id="389" weight="1.0" />
+      <edge source="B042" target="B903" id="390" weight="6.0" />
+      <edge source="B043" target="B045" id="391" weight="3.0" />
+      <edge source="B043" target="B046" id="392" weight="2.0" />
+      <edge source="B043" target="B047" id="393" weight="3.0" />
+      <edge source="B043" target="B048" id="394" weight="4.0" />
+      <edge source="B043" target="B057" id="395" weight="1.0" />
+      <edge source="B043" target="B903" id="396" weight="6.0" />
+      <edge source="B044" target="B045" id="397" weight="1.0" />
+      <edge source="B044" target="B046" id="398" weight="1.0" />
+      <edge source="B044" target="B047" id="399" weight="1.0" />
+      <edge source="B044" target="B048" id="400" weight="2.0" />
+      <edge source="B044" target="B903" id="401" weight="4.0" />
+      <edge source="B045" target="B046" id="402" weight="3.0" />
+      <edge source="B045" target="B047" id="403" weight="5.0" />
+      <edge source="B045" target="B048" id="404" weight="3.0" />
+      <edge source="B045" target="B071" id="405" weight="1.0" />
+      <edge source="B045" target="B903" id="406" weight="6.0" />
+      <edge source="B046" target="B048" id="407" weight="4.0" />
+      <edge source="B046" target="B903" id="408" weight="4.0" />
+      <edge source="B047" target="B048" id="409" weight="3.0" />
+      <edge source="B047" target="B903" id="410" weight="7.0" />
+      <edge source="B048" target="B903" id="411" weight="5.0" />
+      <edge source="B049" target="B050" id="412" weight="1.0" />
+      <edge source="B049" target="B051" id="413" weight="2.0" />
+      <edge source="B049" target="B052" id="414" weight="4.0" />
+      <edge source="B049" target="B053" id="415" weight="3.0" />
+      <edge source="B049" target="B054" id="416" weight="2.0" />
+      <edge source="B049" target="B055" id="417" weight="3.0" />
+      <edge source="B049" target="B057" id="418" weight="2.0" />
+      <edge source="B049" target="B058" id="419" weight="1.0" />
+      <edge source="B049" target="B059" id="420" weight="7.0" />
+      <edge source="B049" target="B060" id="421" weight="4.0" />
+      <edge source="B049" target="B901" id="422" weight="6.0" />
+      <edge source="B049" target="B903" id="423" weight="6.0" />
+      <edge source="B050" target="B051" id="424" weight="3.0" />
+      <edge source="B050" target="B053" id="425" weight="4.0" />
+      <edge source="B050" target="B054" id="426" weight="1.0" />
+      <edge source="B050" target="B055" id="427" weight="2.0" />
+      <edge source="B050" target="B056" id="428" weight="1.0" />
+      <edge source="B050" target="B057" id="429" weight="3.0" />
+      <edge source="B050" target="B059" id="430" weight="3.0" />
+      <edge source="B050" target="B060" id="431" weight="2.0" />
+      <edge source="B050" target="B067" id="432" weight="1.0" />
+      <edge source="B050" target="B901" id="433" weight="2.0" />
+      <edge source="B050" target="B903" id="434" weight="3.0" />
+      <edge source="B051" target="B052" id="435" weight="1.0" />
+      <edge source="B051" target="B053" id="436" weight="5.0" />
+      <edge source="B051" target="B054" id="437" weight="1.0" />
+      <edge source="B051" target="B055" id="438" weight="1.0" />
+      <edge source="B051" target="B056" id="439" weight="2.0" />
+      <edge source="B051" target="B057" id="440" weight="3.0" />
+      <edge source="B051" target="B058" id="441" weight="3.0" />
+      <edge source="B051" target="B059" id="442" weight="2.0" />
+      <edge source="B051" target="B060" id="443" weight="3.0" />
+      <edge source="B051" target="B901" id="444" weight="4.0" />
+      <edge source="B051" target="B903" id="445" weight="4.0" />
+      <edge source="B052" target="B053" id="446" weight="1.0" />
+      <edge source="B052" target="B054" id="447" weight="2.0" />
+      <edge source="B052" target="B055" id="448" weight="4.0" />
+      <edge source="B052" target="B059" id="449" weight="2.0" />
+      <edge source="B052" target="B060" id="450" weight="1.0" />
+      <edge source="B052" target="B901" id="451" weight="3.0" />
+      <edge source="B052" target="B903" id="452" weight="4.0" />
+      <edge source="B053" target="B054" id="453" weight="3.0" />
+      <edge source="B053" target="B055" id="454" weight="3.0" />
+      <edge source="B053" target="B056" id="455" weight="3.0" />
+      <edge source="B053" target="B057" id="456" weight="1.0" />
+      <edge source="B053" target="B058" id="457" weight="1.0" />
+      <edge source="B053" target="B059" id="458" weight="4.0" />
+      <edge source="B053" target="B060" id="459" weight="2.0" />
+      <edge source="B053" target="B901" id="460" weight="1.0" />
+      <edge source="B053" target="B903" id="461" weight="5.0" />
+      <edge source="B054" target="B055" id="462" weight="3.0" />
+      <edge source="B054" target="B056" id="463" weight="1.0" />
+      <edge source="B054" target="B057" id="464" weight="4.0" />
+      <edge source="B054" target="B058" id="465" weight="2.0" />
+      <edge source="B054" target="B059" id="466" weight="1.0" />
+      <edge source="B054" target="B060" id="467" weight="1.0" />
+      <edge source="B054" target="B901" id="468" weight="2.0" />
+      <edge source="B054" target="B903" id="469" weight="6.0" />
+      <edge source="B055" target="B056" id="470" weight="1.0" />
+      <edge source="B055" target="B057" id="471" weight="3.0" />
+      <edge source="B055" target="B058" id="472" weight="3.0" />
+      <edge source="B055" target="B059" id="473" weight="4.0" />
+      <edge source="B055" target="B901" id="474" weight="5.0" />
+      <edge source="B055" target="B903" id="475" weight="7.0" />
+      <edge source="B056" target="B057" id="476" weight="2.0" />
+      <edge source="B056" target="B058" id="477" weight="2.0" />
+      <edge source="B056" target="B059" id="478" weight="1.0" />
+      <edge source="B056" target="B901" id="479" weight="1.0" />
+      <edge source="B056" target="B903" id="480" weight="1.0" />
+      <edge source="B057" target="B058" id="481" weight="4.0" />
+      <edge source="B057" target="B059" id="482" weight="2.0" />
+      <edge source="B057" target="B060" id="483" weight="3.0" />
+      <edge source="B057" target="B901" id="484" weight="3.0" />
+      <edge source="B057" target="B903" id="485" weight="7.0" />
+      <edge source="B058" target="B059" id="486" weight="2.0" />
+      <edge source="B058" target="B060" id="487" weight="2.0" />
+      <edge source="B058" target="B901" id="488" weight="3.0" />
+      <edge source="B058" target="B903" id="489" weight="5.0" />
+      <edge source="B059" target="B060" id="490" weight="2.0" />
+      <edge source="B059" target="B901" id="491" weight="5.0" />
+      <edge source="B059" target="B903" id="492" weight="5.0" />
+      <edge source="B060" target="B901" id="493" weight="2.0" />
+      <edge source="B060" target="B903" id="494" weight="1.0" />
+      <edge source="B061" target="B062" id="495" weight="3.0" />
+      <edge source="B061" target="B063" id="496" weight="2.0" />
+      <edge source="B061" target="B064" id="497" weight="4.0" />
+      <edge source="B061" target="B066" id="498" weight="2.0" />
+      <edge source="B061" target="B067" id="499" weight="4.0" />
+      <edge source="B061" target="B068" id="500" weight="3.0" />
+      <edge source="B061" target="B069" id="501" weight="1.0" />
+      <edge source="B061" target="B070" id="502" weight="1.0" />
+      <edge source="B061" target="B071" id="503" weight="2.0" />
+      <edge source="B061" target="B072" id="504" weight="4.0" />
+      <edge source="B061" target="B902" id="505" weight="7.0" />
+      <edge source="B062" target="B063" id="506" weight="2.0" />
+      <edge source="B062" target="B064" id="507" weight="5.0" />
+      <edge source="B062" target="B065" id="508" weight="3.0" />
+      <edge source="B062" target="B066" id="509" weight="3.0" />
+      <edge source="B062" target="B067" id="510" weight="2.0" />
+      <edge source="B062" target="B068" id="511" weight="3.0" />
+      <edge source="B062" target="B069" id="512" weight="2.0" />
+      <edge source="B062" target="B070" id="513" weight="3.0" />
+      <edge source="B062" target="B071" id="514" weight="5.0" />
+      <edge source="B062" target="B072" id="515" weight="5.0" />
+      <edge source="B062" target="B902" id="516" weight="2.0" />
+      <edge source="B063" target="B064" id="517" weight="3.0" />
+      <edge source="B063" target="B065" id="518" weight="4.0" />
+      <edge source="B063" target="B066" id="519" weight="2.0" />
+      <edge source="B063" target="B067" id="520" weight="4.0" />
+      <edge source="B063" target="B068" id="521" weight="3.0" />
+      <edge source="B063" target="B069" id="522" weight="2.0" />
+      <edge source="B063" target="B070" id="523" weight="3.0" />
+      <edge source="B063" target="B071" id="524" weight="2.0" />
+      <edge source="B063" target="B072" id="525" weight="1.0" />
+      <edge source="B063" target="B902" id="526" weight="3.0" />
+      <edge source="B064" target="B065" id="527" weight="4.0" />
+      <edge source="B064" target="B066" id="528" weight="2.0" />
+      <edge source="B064" target="B067" id="529" weight="6.0" />
+      <edge source="B064" target="B068" id="530" weight="5.0" />
+      <edge source="B064" target="B069" id="531" weight="4.0" />
+      <edge source="B064" target="B070" id="532" weight="2.0" />
+      <edge source="B064" target="B071" id="533" weight="6.0" />
+      <edge source="B064" target="B072" id="534" weight="4.0" />
+      <edge source="B064" target="B902" id="535" weight="4.0" />
+      <edge source="B065" target="B066" id="536" weight="3.0" />
+      <edge source="B065" target="B067" id="537" weight="1.0" />
+      <edge source="B065" target="B068" id="538" weight="6.0" />
+      <edge source="B065" target="B069" id="539" weight="1.0" />
+      <edge source="B065" target="B071" id="540" weight="3.0" />
+      <edge source="B065" target="B072" id="541" weight="2.0" />
+      <edge source="B065" target="B902" id="542" weight="3.0" />
+      <edge source="B066" target="B068" id="543" weight="2.0" />
+      <edge source="B066" target="B069" id="544" weight="4.0" />
+      <edge source="B066" target="B070" id="545" weight="2.0" />
+      <edge source="B066" target="B071" id="546" weight="1.0" />
+      <edge source="B066" target="B072" id="547" weight="2.0" />
+      <edge source="B066" target="B902" id="548" weight="3.0" />
+      <edge source="B067" target="B068" id="549" weight="3.0" />
+      <edge source="B067" target="B069" id="550" weight="1.0" />
+      <edge source="B067" target="B070" id="551" weight="2.0" />
+      <edge source="B067" target="B071" id="552" weight="3.0" />
+      <edge source="B067" target="B072" id="553" weight="4.0" />
+      <edge source="B067" target="B901" id="554" weight="1.0" />
+      <edge source="B067" target="B902" id="555" weight="1.0" />
+      <edge source="B067" target="B903" id="556" weight="1.0" />
+      <edge source="B068" target="B071" id="557" weight="2.0" />
+      <edge source="B068" target="B072" id="558" weight="1.0" />
+      <edge source="B068" target="B902" id="559" weight="3.0" />
+      <edge source="B068" target="B903" id="560" weight="1.0" />
+      <edge source="B069" target="B070" id="561" weight="3.0" />
+      <edge source="B069" target="B071" id="562" weight="3.0" />
+      <edge source="B069" target="B072" id="563" weight="3.0" />
+      <edge source="B069" target="B902" id="564" weight="2.0" />
+      <edge source="B070" target="B071" id="565" weight="2.0" />
+      <edge source="B070" target="B072" id="566" weight="2.0" />
+      <edge source="B070" target="B901" id="567" weight="1.0" />
+      <edge source="B070" target="B902" id="568" weight="1.0" />
+      <edge source="B071" target="B072" id="569" weight="1.0" />
+      <edge source="B071" target="B902" id="570" weight="1.0" />
+      <edge source="B072" target="B902" id="571" weight="2.0" />
+      <edge source="B901" target="B902" id="572" weight="2.0" />
+      <edge source="B901" target="B903" id="573" weight="11.0" />
+    </edges>
+  </graph>
+</gexf>
