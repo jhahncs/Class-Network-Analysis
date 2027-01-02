@@ -1,0 +1,533 @@
+<?xml version='1.0' encoding='utf-8'?>
+<gexf xmlns="http://www.gexf.net/1.2draft" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.gexf.net/1.2draft http://www.gexf.net/1.2draft/gexf.xsd" version="1.2">
+  <meta lastmodifieddate="2027-01-02">
+    <creator>NetworkX 3.7</creator>
+  </meta>
+  <graph defaultedgetype="directed" mode="static" name="">
+    <attributes mode="static" class="node">
+      <attribute id="0" title="지역" type="string" />
+      <attribute id="1" title="주작물" type="string" />
+      <attribute id="2" title="구매처유형" type="string" />
+    </attributes>
+    <nodes>
+      <node id="F01" label="농가01">
+        <attvalues>
+          <attvalue for="0" value="동부" />
+          <attvalue for="1" value="감자" />
+        </attvalues>
+      </node>
+      <node id="F02" label="농가02">
+        <attvalues>
+          <attvalue for="0" value="서부" />
+          <attvalue for="1" value="마늘" />
+        </attvalues>
+      </node>
+      <node id="F03" label="농가03">
+        <attvalues>
+          <attvalue for="0" value="남부" />
+          <attvalue for="1" value="감귤" />
+        </attvalues>
+      </node>
+      <node id="F04" label="농가04">
+        <attvalues>
+          <attvalue for="0" value="북부" />
+          <attvalue for="1" value="감자" />
+        </attvalues>
+      </node>
+      <node id="F05" label="농가05">
+        <attvalues>
+          <attvalue for="0" value="동부" />
+          <attvalue for="1" value="월동무" />
+        </attvalues>
+      </node>
+      <node id="F06" label="농가06">
+        <attvalues>
+          <attvalue for="0" value="서부" />
+          <attvalue for="1" value="양배추" />
+        </attvalues>
+      </node>
+      <node id="F07" label="농가07">
+        <attvalues>
+          <attvalue for="0" value="남부" />
+          <attvalue for="1" value="감귤" />
+        </attvalues>
+      </node>
+      <node id="F08" label="농가08">
+        <attvalues>
+          <attvalue for="0" value="북부" />
+          <attvalue for="1" value="감귤" />
+        </attvalues>
+      </node>
+      <node id="F09" label="농가09">
+        <attvalues>
+          <attvalue for="0" value="동부" />
+          <attvalue for="1" value="당근" />
+        </attvalues>
+      </node>
+      <node id="F10" label="농가10">
+        <attvalues>
+          <attvalue for="0" value="서부" />
+          <attvalue for="1" value="양배추" />
+        </attvalues>
+      </node>
+      <node id="F11" label="농가11">
+        <attvalues>
+          <attvalue for="0" value="남부" />
+          <attvalue for="1" value="브로콜리" />
+        </attvalues>
+      </node>
+      <node id="F12" label="농가12">
+        <attvalues>
+          <attvalue for="0" value="북부" />
+          <attvalue for="1" value="감귤" />
+        </attvalues>
+      </node>
+      <node id="F13" label="농가13">
+        <attvalues>
+          <attvalue for="0" value="동부" />
+          <attvalue for="1" value="당근" />
+        </attvalues>
+      </node>
+      <node id="F14" label="농가14">
+        <attvalues>
+          <attvalue for="0" value="서부" />
+          <attvalue for="1" value="브로콜리" />
+        </attvalues>
+      </node>
+      <node id="F15" label="농가15">
+        <attvalues>
+          <attvalue for="0" value="남부" />
+          <attvalue for="1" value="브로콜리" />
+        </attvalues>
+      </node>
+      <node id="F16" label="농가16">
+        <attvalues>
+          <attvalue for="0" value="북부" />
+          <attvalue for="1" value="감자" />
+        </attvalues>
+      </node>
+      <node id="F17" label="농가17">
+        <attvalues>
+          <attvalue for="0" value="동부" />
+          <attvalue for="1" value="감자" />
+        </attvalues>
+      </node>
+      <node id="F18" label="농가18">
+        <attvalues>
+          <attvalue for="0" value="서부" />
+          <attvalue for="1" value="마늘" />
+        </attvalues>
+      </node>
+      <node id="F19" label="농가19">
+        <attvalues>
+          <attvalue for="0" value="남부" />
+          <attvalue for="1" value="감귤" />
+        </attvalues>
+      </node>
+      <node id="F20" label="농가20">
+        <attvalues>
+          <attvalue for="0" value="북부" />
+          <attvalue for="1" value="메밀" />
+        </attvalues>
+      </node>
+      <node id="F21" label="농가21">
+        <attvalues>
+          <attvalue for="0" value="동부" />
+          <attvalue for="1" value="당근" />
+        </attvalues>
+      </node>
+      <node id="F22" label="농가22">
+        <attvalues>
+          <attvalue for="0" value="서부" />
+          <attvalue for="1" value="마늘" />
+        </attvalues>
+      </node>
+      <node id="F23" label="농가23">
+        <attvalues>
+          <attvalue for="0" value="남부" />
+          <attvalue for="1" value="감귤" />
+        </attvalues>
+      </node>
+      <node id="F24" label="농가24">
+        <attvalues>
+          <attvalue for="0" value="북부" />
+          <attvalue for="1" value="메밀" />
+        </attvalues>
+      </node>
+      <node id="F25" label="농가25">
+        <attvalues>
+          <attvalue for="0" value="동부" />
+          <attvalue for="1" value="감자" />
+        </attvalues>
+      </node>
+      <node id="F26" label="농가26">
+        <attvalues>
+          <attvalue for="0" value="서부" />
+          <attvalue for="1" value="양배추" />
+        </attvalues>
+      </node>
+      <node id="F27" label="농가27">
+        <attvalues>
+          <attvalue for="0" value="남부" />
+          <attvalue for="1" value="브로콜리" />
+        </attvalues>
+      </node>
+      <node id="F28" label="농가28">
+        <attvalues>
+          <attvalue for="0" value="북부" />
+          <attvalue for="1" value="메밀" />
+        </attvalues>
+      </node>
+      <node id="F29" label="농가29">
+        <attvalues>
+          <attvalue for="0" value="동부" />
+          <attvalue for="1" value="감자" />
+        </attvalues>
+      </node>
+      <node id="F30" label="농가30">
+        <attvalues>
+          <attvalue for="0" value="서부" />
+          <attvalue for="1" value="마늘" />
+        </attvalues>
+      </node>
+      <node id="F31" label="농가31">
+        <attvalues>
+          <attvalue for="0" value="남부" />
+          <attvalue for="1" value="감귤" />
+        </attvalues>
+      </node>
+      <node id="F32" label="농가32">
+        <attvalues>
+          <attvalue for="0" value="북부" />
+          <attvalue for="1" value="메밀" />
+        </attvalues>
+      </node>
+      <node id="F33" label="농가33">
+        <attvalues>
+          <attvalue for="0" value="동부" />
+          <attvalue for="1" value="월동무" />
+        </attvalues>
+      </node>
+      <node id="F34" label="농가34">
+        <attvalues>
+          <attvalue for="0" value="서부" />
+          <attvalue for="1" value="마늘" />
+        </attvalues>
+      </node>
+      <node id="F35" label="농가35">
+        <attvalues>
+          <attvalue for="0" value="남부" />
+          <attvalue for="1" value="브로콜리" />
+        </attvalues>
+      </node>
+      <node id="F36" label="농가36">
+        <attvalues>
+          <attvalue for="0" value="북부" />
+          <attvalue for="1" value="감귤" />
+        </attvalues>
+      </node>
+      <node id="F37" label="농가37">
+        <attvalues>
+          <attvalue for="0" value="동부" />
+          <attvalue for="1" value="당근" />
+        </attvalues>
+      </node>
+      <node id="F38" label="농가38">
+        <attvalues>
+          <attvalue for="0" value="서부" />
+          <attvalue for="1" value="마늘" />
+        </attvalues>
+      </node>
+      <node id="F39" label="농가39">
+        <attvalues>
+          <attvalue for="0" value="남부" />
+          <attvalue for="1" value="감귤" />
+        </attvalues>
+      </node>
+      <node id="F40" label="농가40">
+        <attvalues>
+          <attvalue for="0" value="북부" />
+          <attvalue for="1" value="메밀" />
+        </attvalues>
+      </node>
+      <node id="F41" label="농가41">
+        <attvalues>
+          <attvalue for="0" value="동부" />
+          <attvalue for="1" value="당근" />
+        </attvalues>
+      </node>
+      <node id="F42" label="농가42">
+        <attvalues>
+          <attvalue for="0" value="서부" />
+          <attvalue for="1" value="브로콜리" />
+        </attvalues>
+      </node>
+      <node id="F43" label="농가43">
+        <attvalues>
+          <attvalue for="0" value="남부" />
+          <attvalue for="1" value="브로콜리" />
+        </attvalues>
+      </node>
+      <node id="F44" label="농가44">
+        <attvalues>
+          <attvalue for="0" value="북부" />
+          <attvalue for="1" value="감자" />
+        </attvalues>
+      </node>
+      <node id="F45" label="농가45">
+        <attvalues>
+          <attvalue for="0" value="동부" />
+          <attvalue for="1" value="당근" />
+        </attvalues>
+      </node>
+      <node id="F46" label="농가46">
+        <attvalues>
+          <attvalue for="0" value="서부" />
+          <attvalue for="1" value="브로콜리" />
+        </attvalues>
+      </node>
+      <node id="F47" label="농가47">
+        <attvalues>
+          <attvalue for="0" value="남부" />
+          <attvalue for="1" value="감귤" />
+        </attvalues>
+      </node>
+      <node id="F48" label="농가48">
+        <attvalues>
+          <attvalue for="0" value="북부" />
+          <attvalue for="1" value="메밀" />
+        </attvalues>
+      </node>
+      <node id="F49" label="농가49">
+        <attvalues>
+          <attvalue for="0" value="동부" />
+          <attvalue for="1" value="월동무" />
+        </attvalues>
+      </node>
+      <node id="F50" label="농가50">
+        <attvalues>
+          <attvalue for="0" value="서부" />
+          <attvalue for="1" value="양배추" />
+        </attvalues>
+      </node>
+      <node id="F51" label="농가51">
+        <attvalues>
+          <attvalue for="0" value="남부" />
+          <attvalue for="1" value="감귤" />
+        </attvalues>
+      </node>
+      <node id="F52" label="농가52">
+        <attvalues>
+          <attvalue for="0" value="북부" />
+          <attvalue for="1" value="감귤" />
+        </attvalues>
+      </node>
+      <node id="F53" label="농가53">
+        <attvalues>
+          <attvalue for="0" value="동부" />
+          <attvalue for="1" value="월동무" />
+        </attvalues>
+      </node>
+      <node id="F54" label="농가54">
+        <attvalues>
+          <attvalue for="0" value="서부" />
+          <attvalue for="1" value="양배추" />
+        </attvalues>
+      </node>
+      <node id="F55" label="농가55">
+        <attvalues>
+          <attvalue for="0" value="남부" />
+          <attvalue for="1" value="감귤" />
+        </attvalues>
+      </node>
+      <node id="F56" label="농가56">
+        <attvalues>
+          <attvalue for="0" value="북부" />
+          <attvalue for="1" value="감자" />
+        </attvalues>
+      </node>
+      <node id="F57" label="농가57">
+        <attvalues>
+          <attvalue for="0" value="동부" />
+          <attvalue for="1" value="감자" />
+        </attvalues>
+      </node>
+      <node id="F58" label="농가58">
+        <attvalues>
+          <attvalue for="0" value="서부" />
+          <attvalue for="1" value="양배추" />
+        </attvalues>
+      </node>
+      <node id="F59" label="농가59">
+        <attvalues>
+          <attvalue for="0" value="남부" />
+          <attvalue for="1" value="브로콜리" />
+        </attvalues>
+      </node>
+      <node id="F60" label="농가60">
+        <attvalues>
+          <attvalue for="0" value="북부" />
+          <attvalue for="1" value="감귤" />
+        </attvalues>
+      </node>
+      <node id="V01" label="공판장A">
+        <attvalues>
+          <attvalue for="2" value="공판장" />
+        </attvalues>
+      </node>
+      <node id="V02" label="공판장B">
+        <attvalues>
+          <attvalue for="2" value="공판장" />
+        </attvalues>
+      </node>
+      <node id="V03" label="도매시장(도외)">
+        <attvalues>
+          <attvalue for="2" value="도매시장" />
+        </attvalues>
+      </node>
+      <node id="V04" label="가공업체A">
+        <attvalues>
+          <attvalue for="2" value="가공업체" />
+        </attvalues>
+      </node>
+      <node id="V05" label="가공업체B">
+        <attvalues>
+          <attvalue for="2" value="가공업체" />
+        </attvalues>
+      </node>
+      <node id="V06" label="온라인직판">
+        <attvalues>
+          <attvalue for="2" value="직거래" />
+        </attvalues>
+      </node>
+      <node id="V07" label="로컬푸드매장">
+        <attvalues>
+          <attvalue for="2" value="직거래" />
+        </attvalues>
+      </node>
+      <node id="V08" label="수출업체">
+        <attvalues>
+          <attvalue for="2" value="수출" />
+        </attvalues>
+      </node>
+      <node id="V09" label="급식센터">
+        <attvalues>
+          <attvalue for="2" value="공공" />
+        </attvalues>
+      </node>
+      <node id="V10" label="대형마트">
+        <attvalues>
+          <attvalue for="2" value="유통" />
+        </attvalues>
+      </node>
+    </nodes>
+    <edges>
+      <edge source="F01" target="V01" id="0" weight="33.0" />
+      <edge source="F01" target="V03" id="1" weight="30.0" />
+      <edge source="F02" target="V01" id="2" weight="37.0" />
+      <edge source="F02" target="V02" id="3" weight="17.0" />
+      <edge source="F02" target="V05" id="4" weight="5.0" />
+      <edge source="F03" target="V03" id="5" weight="26.0" />
+      <edge source="F04" target="V10" id="6" weight="37.0" />
+      <edge source="F05" target="V01" id="7" weight="58.0" />
+      <edge source="F06" target="V01" id="8" weight="17.0" />
+      <edge source="F06" target="V03" id="9" weight="30.0" />
+      <edge source="F07" target="V01" id="10" weight="13.0" />
+      <edge source="F08" target="V01" id="11" weight="33.0" />
+      <edge source="F09" target="V03" id="12" weight="22.0" />
+      <edge source="F09" target="V04" id="13" weight="36.0" />
+      <edge source="F09" target="V06" id="14" weight="39.0" />
+      <edge source="F10" target="V01" id="15" weight="43.0" />
+      <edge source="F11" target="V01" id="16" weight="39.0" />
+      <edge source="F12" target="V01" id="17" weight="80.0" />
+      <edge source="F13" target="V01" id="18" weight="17.0" />
+      <edge source="F14" target="V01" id="19" weight="21.0" />
+      <edge source="F14" target="V03" id="20" weight="9.0" />
+      <edge source="F14" target="V05" id="21" weight="29.0" />
+      <edge source="F15" target="V01" id="22" weight="20.0" />
+      <edge source="F15" target="V06" id="23" weight="31.0" />
+      <edge source="F16" target="V01" id="24" weight="30.0" />
+      <edge source="F16" target="V03" id="25" weight="23.0" />
+      <edge source="F17" target="V01" id="26" weight="36.0" />
+      <edge source="F17" target="V10" id="27" weight="14.0" />
+      <edge source="F18" target="V10" id="28" weight="17.0" />
+      <edge source="F19" target="V01" id="29" weight="23.0" />
+      <edge source="F19" target="V05" id="30" weight="20.0" />
+      <edge source="F20" target="V01" id="31" weight="8.0" />
+      <edge source="F20" target="V09" id="32" weight="25.0" />
+      <edge source="F21" target="V01" id="33" weight="15.0" />
+      <edge source="F21" target="V03" id="34" weight="33.0" />
+      <edge source="F21" target="V10" id="35" weight="15.0" />
+      <edge source="F22" target="V01" id="36" weight="11.0" />
+      <edge source="F22" target="V07" id="37" weight="25.0" />
+      <edge source="F22" target="V09" id="38" weight="19.0" />
+      <edge source="F23" target="V01" id="39" weight="28.0" />
+      <edge source="F23" target="V10" id="40" weight="39.0" />
+      <edge source="F24" target="V01" id="41" weight="17.0" />
+      <edge source="F24" target="V02" id="42" weight="17.0" />
+      <edge source="F24" target="V03" id="43" weight="23.0" />
+      <edge source="F25" target="V03" id="44" weight="8.0" />
+      <edge source="F25" target="V05" id="45" weight="12.0" />
+      <edge source="F26" target="V02" id="46" weight="9.0" />
+      <edge source="F27" target="V02" id="47" weight="36.0" />
+      <edge source="F27" target="V06" id="48" weight="71.0" />
+      <edge source="F28" target="V01" id="49" weight="28.0" />
+      <edge source="F28" target="V02" id="50" weight="13.0" />
+      <edge source="F28" target="V03" id="51" weight="9.0" />
+      <edge source="F29" target="V01" id="52" weight="36.0" />
+      <edge source="F29" target="V05" id="53" weight="6.0" />
+      <edge source="F29" target="V10" id="54" weight="25.0" />
+      <edge source="F30" target="V01" id="55" weight="34.0" />
+      <edge source="F31" target="V03" id="56" weight="12.0" />
+      <edge source="F32" target="V09" id="57" weight="15.0" />
+      <edge source="F33" target="V01" id="58" weight="27.0" />
+      <edge source="F33" target="V10" id="59" weight="9.0" />
+      <edge source="F34" target="V01" id="60" weight="63.0" />
+      <edge source="F34" target="V03" id="61" weight="6.0" />
+      <edge source="F35" target="V01" id="62" weight="22.0" />
+      <edge source="F35" target="V03" id="63" weight="24.0" />
+      <edge source="F35" target="V05" id="64" weight="33.0" />
+      <edge source="F36" target="V01" id="65" weight="19.0" />
+      <edge source="F36" target="V04" id="66" weight="17.0" />
+      <edge source="F36" target="V10" id="67" weight="36.0" />
+      <edge source="F37" target="V09" id="68" weight="18.0" />
+      <edge source="F38" target="V02" id="69" weight="40.0" />
+      <edge source="F39" target="V01" id="70" weight="35.0" />
+      <edge source="F40" target="V01" id="71" weight="18.0" />
+      <edge source="F41" target="V05" id="72" weight="16.0" />
+      <edge source="F42" target="V02" id="73" weight="24.0" />
+      <edge source="F42" target="V04" id="74" weight="19.0" />
+      <edge source="F42" target="V05" id="75" weight="38.0" />
+      <edge source="F43" target="V03" id="76" weight="30.0" />
+      <edge source="F44" target="V01" id="77" weight="63.0" />
+      <edge source="F45" target="V08" id="78" weight="37.0" />
+      <edge source="F45" target="V10" id="79" weight="36.0" />
+      <edge source="F46" target="V01" id="80" weight="74.0" />
+      <edge source="F46" target="V04" id="81" weight="34.0" />
+      <edge source="F47" target="V01" id="82" weight="30.0" />
+      <edge source="F48" target="V02" id="83" weight="34.0" />
+      <edge source="F48" target="V04" id="84" weight="22.0" />
+      <edge source="F49" target="V01" id="85" weight="49.0" />
+      <edge source="F49" target="V10" id="86" weight="37.0" />
+      <edge source="F50" target="V02" id="87" weight="12.0" />
+      <edge source="F50" target="V05" id="88" weight="11.0" />
+      <edge source="F51" target="V01" id="89" weight="21.0" />
+      <edge source="F52" target="V01" id="90" weight="74.0" />
+      <edge source="F52" target="V07" id="91" weight="31.0" />
+      <edge source="F53" target="V01" id="92" weight="55.0" />
+      <edge source="F53" target="V10" id="93" weight="10.0" />
+      <edge source="F54" target="V06" id="94" weight="17.0" />
+      <edge source="F54" target="V09" id="95" weight="6.0" />
+      <edge source="F55" target="V03" id="96" weight="20.0" />
+      <edge source="F56" target="V01" id="97" weight="5.0" />
+      <edge source="F56" target="V05" id="98" weight="16.0" />
+      <edge source="F56" target="V06" id="99" weight="22.0" />
+      <edge source="F57" target="V01" id="100" weight="80.0" />
+      <edge source="F58" target="V03" id="101" weight="56.0" />
+      <edge source="F59" target="V04" id="102" weight="22.0" />
+      <edge source="F60" target="V01" id="103" weight="12.0" />
+      <edge source="F60" target="V02" id="104" weight="25.0" />
+      <edge source="F60" target="V06" id="105" weight="35.0" />
+    </edges>
+  </graph>
+</gexf>

@@ -413,6 +413,22 @@ const R = {
     if (d.time) s.addText(d.time, tb({ x: W - M - 3, y: 0.8, w: 3, h: 0.5, fontSize: 16, color: "BFE3DE", align: "right" }));
     return s;
   },
+  images(pres, d, sec) {
+    // 그림 1~2장과 그림마다 머리말·설명 (그림은 tools/slides/img/ 아래, 가로:세로 약 1.24:1)
+    const s = pres.addSlide({ masterName: "CONTENT", sectionTitle: sec });
+    s.addText(d.title, { placeholder: "title" });
+    const n = d.images.length, gap = 0.5;
+    const cw = (W - 2 * M - gap * (n - 1)) / n;
+    const ih = Math.min(4.3, cw / (d.ratio || 1.236)), iw = ih * (d.ratio || 1.236);
+    d.images.forEach((im, i) => {
+      const x = M + i * (cw + gap);
+      s.addText(im.head, tb({ x, y: 1.4, w: cw, h: 0.45, fontSize: 17, bold: true, color: i === 0 && n > 1 ? COL.coral : COL.teal }));
+      s.addImage({ path: path.join(__dirname, "img", im.file), x: x + (cw - iw) / 2, y: 1.9, w: iw, h: ih,
+        altText: im.alt || im.head });
+      if (im.caption) s.addText(im.caption, tb({ x, y: 1.95 + ih, w: cw, h: 0.75, fontSize: 13, color: COL.muted }));
+    });
+    return s;
+  },
   stats(pres, d, sec) {
     const s = pres.addSlide({ masterName: "CONTENT", sectionTitle: sec });
     s.addText(d.title, { placeholder: "title" });
